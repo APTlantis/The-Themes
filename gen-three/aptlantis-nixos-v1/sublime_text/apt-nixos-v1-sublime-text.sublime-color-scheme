@@ -1,0 +1,88 @@
+{
+  "name": "Aptlantis-NixOS-v1",
+  "globals": {
+    "background": "#03132B",
+    "foreground": "#FEFFFF",
+    "caret": "#FEFFFF",
+    "line_highlight": "#111D2E",
+    "gutter": "#111D2E",
+    "gutter_foreground": "#8391AB",
+    "selection": "#132C57",
+    "selection_foreground": "#FEFFFF",
+    "selection_border": "#6F7D96",
+    "inactive_selection": "#132C57",
+    "inactive_selection_foreground": "#FEFFFF",
+    "find_highlight": "#132C57",
+    "find_highlight_foreground": "#FEFFFF",
+    "accent": "#588FEB",
+    "line_diff_added": "#8EE6FA",
+    "line_diff_deleted": "#BF7F5D",
+    "line_diff_modified": "#E6A963"
+  },
+  "rules": [
+    {
+      "scope": "comment",
+      "foreground": "#8391AB"
+    },
+    {
+      "scope": "string",
+      "foreground": "#8594AE"
+    },
+    {
+      "scope": "constant",
+      "foreground": "#279DF4"
+    },
+    {
+      "scope": "constant.numeric",
+      "foreground": "#E6A963"
+    },
+    {
+      "scope": "keyword",
+      "foreground": "#5EBAE7"
+    },
+    {
+      "scope": "keyword.operator",
+      "foreground": "#BF7F5D"
+    },
+    {
+      "scope": "entity.name.function, support.function",
+      "foreground": "#5092E6"
+    },
+    {
+      "scope": "entity.name.type, support.type, support.class",
+      "foreground": "#8EE6FA"
+    },
+    {
+      "scope": "entity.name.tag",
+      "foreground": "#5EBAE7"
+    },
+    {
+      "scope": "entity.other.attribute-name",
+      "foreground": "#8EE6FA"
+    },
+    {
+      "scope": "constant.character.escape",
+      "foreground": "#279DF4"
+    },
+    {
+      "scope": "entity.name.label",
+      "foreground": "#5092E6"
+    },
+    {
+      "scope": "invalid",
+      "foreground": "#BF7F5D"
+    },
+    {
+      "scope": "markup.inserted",
+      "foreground": "#8EE6FA"
+    },
+    {
+      "scope": "markup.deleted",
+      "foreground": "#BF7F5D"
+    },
+    {
+      "scope": "markup.changed",
+      "foreground": "#E6A963"
+    }
+  ]
+}

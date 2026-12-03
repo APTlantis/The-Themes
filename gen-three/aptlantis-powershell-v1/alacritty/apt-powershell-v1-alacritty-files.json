@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-Powershell-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "powershell-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-powershell-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-powershell-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-powershell-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "fb8df34c1ea34ca89ced6e61d8247cd51e9d9c0e43965433dcd75d35c9209f2c"
+    },
+    {
+      "file": "apt-powershell-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "bba131e14f45ab35d155de2b23b0a94130fe2f6f6bc21b2f7d1fa2b87ec6205f"
+    },
+    {
+      "file": "apt-powershell-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "78694c68932b359c9e1b8083f95cfde2b866e4876c4c7f281aada0f3b9b2e032"
+    },
+    {
+      "file": "apt-powershell-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "5abae3091f20d49bd8216ae87f7d69b34709af8fa477bf65ff31281511b493e0"
+    },
+    {
+      "file": "apt-powershell-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "38cbe4d1aa30e1fcd78790975c34aada1572e53e2e6920a73394cf33cfdc106b"
+    }
+  ]
+}

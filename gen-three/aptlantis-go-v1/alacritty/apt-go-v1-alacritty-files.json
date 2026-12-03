@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-Go-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "go-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-go-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-go-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-go-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "97e715b3700586bfa1405bea1e4a0f32da3612eee8484f18dab74feaa736994b"
+    },
+    {
+      "file": "apt-go-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "0b25887feca3741efc3c1bd83e664482787273981296e6137ad2bb4c3b02d389"
+    },
+    {
+      "file": "apt-go-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "40f8d031bd36d23603a42e91c8fa1fa4803c7da7149550d81aaa07f845bb8508"
+    },
+    {
+      "file": "apt-go-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "a3a63ec7aa8083a098b637faa198f306b158065ff35b076d68fd93dcb7ed01b6"
+    },
+    {
+      "file": "apt-go-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "673198ab24b80a6e15a0eb498fe534a8265f94391b09155aad434f80a3c1c2b3"
+    }
+  ]
+}

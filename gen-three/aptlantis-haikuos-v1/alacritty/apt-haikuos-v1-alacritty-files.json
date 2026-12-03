@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-HaikuOS-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "haikuos-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-haikuos-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-haikuos-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-haikuos-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "255d15ac22f1e5b9191f7ec98b1ef257defcc541783de108387a518c4d87506e"
+    },
+    {
+      "file": "apt-haikuos-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "d3f08c43fca7f13671f49b12e8d08c1adad67f73e4ffbba4f24794bc4231ebd8"
+    },
+    {
+      "file": "apt-haikuos-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "617f556256a4ef38290d8dc7ffd8dadc24c990f6908b641a680c69cf324fdfe1"
+    },
+    {
+      "file": "apt-haikuos-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "e0082eea1cf874b2b4810eab5db8dc024a5e3f3cc972bf4194f7f9e50c44a605"
+    },
+    {
+      "file": "apt-haikuos-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "b50e62f8320c89cac8cdf7bc776919510ae09df02b01d96b340408974242a4f7"
+    }
+  ]
+}

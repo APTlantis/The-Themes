@@ -1,0 +1,88 @@
+{
+  "name": "Aptlantis-Go-v1",
+  "globals": {
+    "background": "#011A2E",
+    "foreground": "#FDFEFE",
+    "caret": "#FDFEFE",
+    "line_highlight": "#122332",
+    "gutter": "#122332",
+    "gutter_foreground": "#39A3D2",
+    "selection": "#003536",
+    "selection_foreground": "#FDFEFE",
+    "selection_border": "#0284B2",
+    "inactive_selection": "#003536",
+    "inactive_selection_foreground": "#FDFEFE",
+    "find_highlight": "#003536",
+    "find_highlight_foreground": "#FDFEFE",
+    "accent": "#35FAFD",
+    "line_diff_added": "#7CA379",
+    "line_diff_deleted": "#D38541",
+    "line_diff_modified": "#FABC32"
+  },
+  "rules": [
+    {
+      "scope": "comment",
+      "foreground": "#39A3D2"
+    },
+    {
+      "scope": "string",
+      "foreground": "#809EB8"
+    },
+    {
+      "scope": "constant",
+      "foreground": "#FABC32"
+    },
+    {
+      "scope": "constant.numeric",
+      "foreground": "#2DCBFC"
+    },
+    {
+      "scope": "keyword",
+      "foreground": "#97C607"
+    },
+    {
+      "scope": "keyword.operator",
+      "foreground": "#D38541"
+    },
+    {
+      "scope": "entity.name.function, support.function",
+      "foreground": "#FBF3B9"
+    },
+    {
+      "scope": "entity.name.type, support.type, support.class",
+      "foreground": "#5394FF"
+    },
+    {
+      "scope": "entity.name.tag",
+      "foreground": "#97C607"
+    },
+    {
+      "scope": "entity.other.attribute-name",
+      "foreground": "#5394FF"
+    },
+    {
+      "scope": "constant.character.escape",
+      "foreground": "#FABC32"
+    },
+    {
+      "scope": "entity.name.label",
+      "foreground": "#FBF3B9"
+    },
+    {
+      "scope": "invalid",
+      "foreground": "#D38541"
+    },
+    {
+      "scope": "markup.inserted",
+      "foreground": "#7CA379"
+    },
+    {
+      "scope": "markup.deleted",
+      "foreground": "#D38541"
+    },
+    {
+      "scope": "markup.changed",
+      "foreground": "#FABC32"
+    }
+  ]
+}

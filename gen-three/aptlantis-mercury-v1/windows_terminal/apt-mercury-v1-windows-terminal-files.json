@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "windows_terminal",
+  "theme": "Aptlantis-Mercury-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "mercury-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-mercury-v1-windows-terminal",
+  "files": [
+    {
+      "file": "apt-mercury-v1-windows-terminal-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "9eb4a457b4ba69c5e40b7a8c9e2ebb589f128e1465313216e085cc89f090b212"
+    },
+    {
+      "file": "apt-mercury-v1-windows-terminal-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "46b857a1df9477ba9af8d2ee956a08ab2da397b449630bb562841687ee13a4b5"
+    },
+    {
+      "file": "apt-mercury-v1-windows-terminal-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "c71e9cfbba9efcdc34d9c6a7015b88156c6d7ee7577cfa1f26936cb1d1b0b200"
+    },
+    {
+      "file": "apt-mercury-v1-windows-terminal-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "ec415fdae8a010dffd656fd43b880e527d07aa94eead27e8ef101ebff275cb19"
+    },
+    {
+      "file": "apt-mercury-v1-windows-terminal.json",
+      "role": "primary",
+      "logical_name": "windows-terminal.json",
+      "fixed_name_reason": null,
+      "sha256": "2eae2042358d72e96d9bf63d6ac2a09a30d50e00af7ccb902cc0b8172f9a0724"
+    }
+  ]
+}

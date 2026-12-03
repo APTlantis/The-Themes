@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "windows_terminal",
+  "theme": "Aptlantis-BlueSlate-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "blueslate-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-blueslate-v1-windows-terminal",
+  "files": [
+    {
+      "file": "apt-blueslate-v1-windows-terminal-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "9a77eb1adddfa40dd2116d380db2c103d1eb3a969e943231dc2a2ba0e61bccaa"
+    },
+    {
+      "file": "apt-blueslate-v1-windows-terminal-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "910be6f3946144891ae63741426e4c1e01a56e6d3c1e46c815dc8f6b0e265ef2"
+    },
+    {
+      "file": "apt-blueslate-v1-windows-terminal-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "f80fd9cbf6aeb0a6c82f1f6a3c2f160dcee35a402b0483aa3b730ab43f616a8a"
+    },
+    {
+      "file": "apt-blueslate-v1-windows-terminal-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "d33ba473d74f8e0773ac9ec1056bb35400e7a2611167ca6d8e5b26f905fc38bb"
+    },
+    {
+      "file": "apt-blueslate-v1-windows-terminal.json",
+      "role": "primary",
+      "logical_name": "windows-terminal.json",
+      "fixed_name_reason": null,
+      "sha256": "8e22d6f9bbe005b28643a8e99c1f2b142e443f79f7f756935b7f4820e8105400"
+    }
+  ]
+}

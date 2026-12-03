@@ -1,0 +1,277 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mermaid source review</title><style>body{font:16px/1.5 system-ui;max-width:1000px;margin:auto;padding:24px;background:#101820;color:#e8edf3}a{color:#a4ccdf}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>Aptlantis-Futhark-v1 / Mermaid source review</h1><p>Reference contract: Mermaid base theme, Classic appearance, JSON initialize/CLI config; frontmatter requires Mermaid 10.5+. Init directives are a legacy compatibility format. Generation writes source only and performs no Mermaid rendering. Flowchart, sequence, class, state and ER examples exercise a bounded subset; other properties and diagram families can use renderer-derived colors. GitHub/GitLab/Obsidian use host-managed versions and may filter configuration. Notion and Confluence/plugin support is partial and requires testing in the host. No CSS injection, downloaded fonts, Neo or hand-drawn appearance is requested. Native application import/rendering and visual acceptance remain pending.</p><p><a download href="apt-futhark-v1-mermaid.json">Download Mermaid JSON config</a></p><section><h2>flowchart</h2><a download href="apt-futhark-v1-mermaid-flowchart.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#011D2C&quot;
+    primaryColor: &quot;#142631&quot;
+    primaryTextColor: &quot;#FEFEFE&quot;
+    primaryBorderColor: &quot;#F6A56A&quot;
+    secondaryColor: &quot;#1D303B&quot;
+    secondaryTextColor: &quot;#FEFEFE&quot;
+    secondaryBorderColor: &quot;#82A1B5&quot;
+    tertiaryColor: &quot;#011D2C&quot;
+    tertiaryTextColor: &quot;#FEFEFE&quot;
+    tertiaryBorderColor: &quot;#687B87&quot;
+    textColor: &quot;#FEFEFE&quot;
+    lineColor: &quot;#8CA0AC&quot;
+    mainBkg: &quot;#142631&quot;
+    nodeBorder: &quot;#F6A56A&quot;
+    nodeTextColor: &quot;#FEFEFE&quot;
+    clusterBkg: &quot;#011D2C&quot;
+    clusterBorder: &quot;#687B87&quot;
+    titleColor: &quot;#FEFEFE&quot;
+    edgeLabelBackground: &quot;#011D2C&quot;
+    actorBkg: &quot;#142631&quot;
+    actorBorder: &quot;#F6A56A&quot;
+    actorTextColor: &quot;#FEFEFE&quot;
+    actorLineColor: &quot;#8CA0AC&quot;
+    signalColor: &quot;#8CA0AC&quot;
+    signalTextColor: &quot;#FEFEFE&quot;
+    labelBoxBkgColor: &quot;#142631&quot;
+    labelBoxBorderColor: &quot;#687B87&quot;
+    labelTextColor: &quot;#FEFEFE&quot;
+    loopTextColor: &quot;#FEFEFE&quot;
+    noteBkgColor: &quot;#1D303B&quot;
+    noteBorderColor: &quot;#82A1B5&quot;
+    noteTextColor: &quot;#FEFEFE&quot;
+    activationBkgColor: &quot;#1D303B&quot;
+    activationBorderColor: &quot;#82A1B5&quot;
+    sequenceNumberColor: &quot;#011D2C&quot;
+    labelColor: &quot;#FEFEFE&quot;
+    altBackground: &quot;#1D303B&quot;
+    classText: &quot;#FEFEFE&quot;
+    errorBkgColor: &quot;#142631&quot;
+    errorTextColor: &quot;#FEFEFE&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+flowchart LR
+    A[Input] --&gt; B{Validate}
+    B --&gt;|Valid| C[Export]
+    B --&gt;|Invalid| D[Review]
+</pre></section><section><h2>sequence</h2><a download href="apt-futhark-v1-mermaid-sequence.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#011D2C&quot;
+    primaryColor: &quot;#142631&quot;
+    primaryTextColor: &quot;#FEFEFE&quot;
+    primaryBorderColor: &quot;#F6A56A&quot;
+    secondaryColor: &quot;#1D303B&quot;
+    secondaryTextColor: &quot;#FEFEFE&quot;
+    secondaryBorderColor: &quot;#82A1B5&quot;
+    tertiaryColor: &quot;#011D2C&quot;
+    tertiaryTextColor: &quot;#FEFEFE&quot;
+    tertiaryBorderColor: &quot;#687B87&quot;
+    textColor: &quot;#FEFEFE&quot;
+    lineColor: &quot;#8CA0AC&quot;
+    mainBkg: &quot;#142631&quot;
+    nodeBorder: &quot;#F6A56A&quot;
+    nodeTextColor: &quot;#FEFEFE&quot;
+    clusterBkg: &quot;#011D2C&quot;
+    clusterBorder: &quot;#687B87&quot;
+    titleColor: &quot;#FEFEFE&quot;
+    edgeLabelBackground: &quot;#011D2C&quot;
+    actorBkg: &quot;#142631&quot;
+    actorBorder: &quot;#F6A56A&quot;
+    actorTextColor: &quot;#FEFEFE&quot;
+    actorLineColor: &quot;#8CA0AC&quot;
+    signalColor: &quot;#8CA0AC&quot;
+    signalTextColor: &quot;#FEFEFE&quot;
+    labelBoxBkgColor: &quot;#142631&quot;
+    labelBoxBorderColor: &quot;#687B87&quot;
+    labelTextColor: &quot;#FEFEFE&quot;
+    loopTextColor: &quot;#FEFEFE&quot;
+    noteBkgColor: &quot;#1D303B&quot;
+    noteBorderColor: &quot;#82A1B5&quot;
+    noteTextColor: &quot;#FEFEFE&quot;
+    activationBkgColor: &quot;#1D303B&quot;
+    activationBorderColor: &quot;#82A1B5&quot;
+    sequenceNumberColor: &quot;#011D2C&quot;
+    labelColor: &quot;#FEFEFE&quot;
+    altBackground: &quot;#1D303B&quot;
+    classText: &quot;#FEFEFE&quot;
+    errorBkgColor: &quot;#142631&quot;
+    errorTextColor: &quot;#FEFEFE&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+sequenceDiagram
+    participant User
+    participant Pipeline
+    User-&gt;&gt;Pipeline: Import palette
+    Note over Pipeline: Preserve canonical colors
+    Pipeline--&gt;&gt;User: Theme files
+</pre></section><section><h2>class</h2><a download href="apt-futhark-v1-mermaid-class.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#011D2C&quot;
+    primaryColor: &quot;#142631&quot;
+    primaryTextColor: &quot;#FEFEFE&quot;
+    primaryBorderColor: &quot;#F6A56A&quot;
+    secondaryColor: &quot;#1D303B&quot;
+    secondaryTextColor: &quot;#FEFEFE&quot;
+    secondaryBorderColor: &quot;#82A1B5&quot;
+    tertiaryColor: &quot;#011D2C&quot;
+    tertiaryTextColor: &quot;#FEFEFE&quot;
+    tertiaryBorderColor: &quot;#687B87&quot;
+    textColor: &quot;#FEFEFE&quot;
+    lineColor: &quot;#8CA0AC&quot;
+    mainBkg: &quot;#142631&quot;
+    nodeBorder: &quot;#F6A56A&quot;
+    nodeTextColor: &quot;#FEFEFE&quot;
+    clusterBkg: &quot;#011D2C&quot;
+    clusterBorder: &quot;#687B87&quot;
+    titleColor: &quot;#FEFEFE&quot;
+    edgeLabelBackground: &quot;#011D2C&quot;
+    actorBkg: &quot;#142631&quot;
+    actorBorder: &quot;#F6A56A&quot;
+    actorTextColor: &quot;#FEFEFE&quot;
+    actorLineColor: &quot;#8CA0AC&quot;
+    signalColor: &quot;#8CA0AC&quot;
+    signalTextColor: &quot;#FEFEFE&quot;
+    labelBoxBkgColor: &quot;#142631&quot;
+    labelBoxBorderColor: &quot;#687B87&quot;
+    labelTextColor: &quot;#FEFEFE&quot;
+    loopTextColor: &quot;#FEFEFE&quot;
+    noteBkgColor: &quot;#1D303B&quot;
+    noteBorderColor: &quot;#82A1B5&quot;
+    noteTextColor: &quot;#FEFEFE&quot;
+    activationBkgColor: &quot;#1D303B&quot;
+    activationBorderColor: &quot;#82A1B5&quot;
+    sequenceNumberColor: &quot;#011D2C&quot;
+    labelColor: &quot;#FEFEFE&quot;
+    altBackground: &quot;#1D303B&quot;
+    classText: &quot;#FEFEFE&quot;
+    errorBkgColor: &quot;#142631&quot;
+    errorTextColor: &quot;#FEFEFE&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+classDiagram
+    class Palette {
+        +colors
+    }
+    class Theme {
+        +tokens
+    }
+    Palette --&gt; Theme : adapts
+</pre></section><section><h2>state</h2><a download href="apt-futhark-v1-mermaid-state.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#011D2C&quot;
+    primaryColor: &quot;#142631&quot;
+    primaryTextColor: &quot;#FEFEFE&quot;
+    primaryBorderColor: &quot;#F6A56A&quot;
+    secondaryColor: &quot;#1D303B&quot;
+    secondaryTextColor: &quot;#FEFEFE&quot;
+    secondaryBorderColor: &quot;#82A1B5&quot;
+    tertiaryColor: &quot;#011D2C&quot;
+    tertiaryTextColor: &quot;#FEFEFE&quot;
+    tertiaryBorderColor: &quot;#687B87&quot;
+    textColor: &quot;#FEFEFE&quot;
+    lineColor: &quot;#8CA0AC&quot;
+    mainBkg: &quot;#142631&quot;
+    nodeBorder: &quot;#F6A56A&quot;
+    nodeTextColor: &quot;#FEFEFE&quot;
+    clusterBkg: &quot;#011D2C&quot;
+    clusterBorder: &quot;#687B87&quot;
+    titleColor: &quot;#FEFEFE&quot;
+    edgeLabelBackground: &quot;#011D2C&quot;
+    actorBkg: &quot;#142631&quot;
+    actorBorder: &quot;#F6A56A&quot;
+    actorTextColor: &quot;#FEFEFE&quot;
+    actorLineColor: &quot;#8CA0AC&quot;
+    signalColor: &quot;#8CA0AC&quot;
+    signalTextColor: &quot;#FEFEFE&quot;
+    labelBoxBkgColor: &quot;#142631&quot;
+    labelBoxBorderColor: &quot;#687B87&quot;
+    labelTextColor: &quot;#FEFEFE&quot;
+    loopTextColor: &quot;#FEFEFE&quot;
+    noteBkgColor: &quot;#1D303B&quot;
+    noteBorderColor: &quot;#82A1B5&quot;
+    noteTextColor: &quot;#FEFEFE&quot;
+    activationBkgColor: &quot;#1D303B&quot;
+    activationBorderColor: &quot;#82A1B5&quot;
+    sequenceNumberColor: &quot;#011D2C&quot;
+    labelColor: &quot;#FEFEFE&quot;
+    altBackground: &quot;#1D303B&quot;
+    classText: &quot;#FEFEFE&quot;
+    errorBkgColor: &quot;#142631&quot;
+    errorTextColor: &quot;#FEFEFE&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+stateDiagram-v2
+    [*] --&gt; Draft
+    Draft --&gt; Validated : check
+    Validated --&gt; Exported : export
+    Exported --&gt; [*]
+</pre></section><section><h2>er</h2><a download href="apt-futhark-v1-mermaid-er.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#011D2C&quot;
+    primaryColor: &quot;#142631&quot;
+    primaryTextColor: &quot;#FEFEFE&quot;
+    primaryBorderColor: &quot;#F6A56A&quot;
+    secondaryColor: &quot;#1D303B&quot;
+    secondaryTextColor: &quot;#FEFEFE&quot;
+    secondaryBorderColor: &quot;#82A1B5&quot;
+    tertiaryColor: &quot;#011D2C&quot;
+    tertiaryTextColor: &quot;#FEFEFE&quot;
+    tertiaryBorderColor: &quot;#687B87&quot;
+    textColor: &quot;#FEFEFE&quot;
+    lineColor: &quot;#8CA0AC&quot;
+    mainBkg: &quot;#142631&quot;
+    nodeBorder: &quot;#F6A56A&quot;
+    nodeTextColor: &quot;#FEFEFE&quot;
+    clusterBkg: &quot;#011D2C&quot;
+    clusterBorder: &quot;#687B87&quot;
+    titleColor: &quot;#FEFEFE&quot;
+    edgeLabelBackground: &quot;#011D2C&quot;
+    actorBkg: &quot;#142631&quot;
+    actorBorder: &quot;#F6A56A&quot;
+    actorTextColor: &quot;#FEFEFE&quot;
+    actorLineColor: &quot;#8CA0AC&quot;
+    signalColor: &quot;#8CA0AC&quot;
+    signalTextColor: &quot;#FEFEFE&quot;
+    labelBoxBkgColor: &quot;#142631&quot;
+    labelBoxBorderColor: &quot;#687B87&quot;
+    labelTextColor: &quot;#FEFEFE&quot;
+    loopTextColor: &quot;#FEFEFE&quot;
+    noteBkgColor: &quot;#1D303B&quot;
+    noteBorderColor: &quot;#82A1B5&quot;
+    noteTextColor: &quot;#FEFEFE&quot;
+    activationBkgColor: &quot;#1D303B&quot;
+    activationBorderColor: &quot;#82A1B5&quot;
+    sequenceNumberColor: &quot;#011D2C&quot;
+    labelColor: &quot;#FEFEFE&quot;
+    altBackground: &quot;#1D303B&quot;
+    classText: &quot;#FEFEFE&quot;
+    errorBkgColor: &quot;#142631&quot;
+    errorTextColor: &quot;#FEFEFE&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+erDiagram
+    PALETTE ||--o{ TOKEN : supplies
+    PALETTE {
+        string identity
+    }
+    TOKEN {
+        string source
+    }
+</pre></section></html>

@@ -1,0 +1,108 @@
+{
+  "schema": "aptlantis.theme-run.v1",
+  "name": "Aptlantis-DuckDB-v1",
+  "variant": "dark",
+  "source_sha256": "53018081b7757837d628f06be100eccd5d514188dafcb210f93eaa8079f0948b",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "duckdb-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "artifact_manifests": {
+    "windows_terminal": "windows_terminal/apt-duckdb-v1-windows-terminal-files.json",
+    "siyuan": "siyuan/apt-duckdb-v1-siyuan-files.json",
+    "typora": "typora/apt-duckdb-v1-typora-files.json",
+    "powerpoint": "powerpoint/apt-duckdb-v1-powerpoint-files.json",
+    "alacritty": "alacritty/apt-duckdb-v1-alacritty-files.json",
+    "notepad_plus_plus": "notepad_plus_plus/apt-duckdb-v1-notepad-plus-plus-files.json",
+    "sublime_text": "sublime_text/apt-duckdb-v1-sublime-text-files.json",
+    "svg": "svg/apt-duckdb-v1-svg-files.json",
+    "syntax_highlighting": "syntax_highlighting/apt-duckdb-v1-syntax-highlighting-files.json",
+    "data_visualization": "data_visualization/apt-duckdb-v1-data-visualization-files.json",
+    "website": "website/apt-duckdb-v1-website-files.json",
+    "kmindz": "kmindz/apt-duckdb-v1-kmindz-files.json",
+    "markdown": "markdown/apt-duckdb-v1-markdown-files.json",
+    "codemirror5": "codemirror5/apt-duckdb-v1-codemirror5-files.json",
+    "codemirror6": "codemirror6/apt-duckdb-v1-codemirror6-files.json",
+    "mermaid": "mermaid/apt-duckdb-v1-mermaid-files.json"
+  },
+  "targets": [
+    "windows_terminal",
+    "siyuan",
+    "typora",
+    "powerpoint",
+    "alacritty",
+    "notepad_plus_plus",
+    "sublime_text",
+    "svg",
+    "syntax_highlighting",
+    "data_visualization",
+    "website",
+    "kmindz",
+    "markdown",
+    "codemirror5",
+    "codemirror6",
+    "mermaid"
+  ],
+  "contrast_failures": 0,
+  "semantic_findings": [
+    {
+      "role": "success",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 47.91908110571785,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "info",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 132.91908110571785,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "green",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 47.91908110571785,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "blue",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_14",
+      "hue_distance": 142.01729335909693,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "magenta",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_14",
+      "hue_distance": 82.01729335909693,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "cyan",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 107.91908110571785,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "kind": "semantic_collision",
+      "source": "color_29",
+      "roles": [
+        "success",
+        "info"
+      ]
+    }
+  ],
+  "native_application_acceptance": "pending",
+  "installation": "not performed"
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-Magick-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "magick-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-magick-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-magick-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-magick-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "ac805084008c8fc0acbc0b180230253e9646d1ef513544654b3c01d38dad5f2b"
+    },
+    {
+      "file": "apt-magick-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "6fa0c6080abe00d13866a42f2f8ae534c117a4eaa3dd2e1a61bdbf38d4ceadc8"
+    },
+    {
+      "file": "apt-magick-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "acf82dd9312bb27e89ba298884d5649214dda28c64ee739f3f95ebdead57e0e8"
+    },
+    {
+      "file": "apt-magick-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "a3eee86a557a6946c252c4e3fd1a49893a779cbec95409ea13acb9bd0ff715d4"
+    },
+    {
+      "file": "apt-magick-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "da21a9ffc9a66865d0631be9b451ec635fdad4274e6941a687336726e70b575e"
+    }
+  ]
+}

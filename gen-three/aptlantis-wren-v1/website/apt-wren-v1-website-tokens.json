@@ -1,0 +1,4405 @@
+{
+  "target": "website",
+  "budget": 112,
+  "named_count": 89,
+  "unique_count": 48,
+  "tokens": {
+    "background": {
+      "hex": "#01161A",
+      "rgb": [
+        1,
+        22,
+        26
+      ],
+      "oklch": [
+        0.1841779910087026,
+        0.030248404504743868,
+        210.63645794879392
+      ],
+      "weight": 796.0,
+      "origin": {
+        "source": "color_04",
+        "purpose": "app background",
+        "requested_oklch": [
+          0.1841779910087026,
+          0.030248404504743868,
+          210.63645794879392
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "foreground": {
+      "hex": "#FEFEFD",
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "oklch": [
+        0.9967476164609226,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "weight": 1752.0,
+      "origin": {
+        "source": "color_32",
+        "purpose": "body text across surfaces",
+        "requested_oklch": [
+          0.9967476164609226,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "panel": {
+      "hex": "#0F1E21",
+      "rgb": [
+        15,
+        30,
+        33
+      ],
+      "oklch": [
+        0.2229785348476913,
+        0.021310497467946794,
+        211.6654500852819
+      ],
+      "requested_oklch": [
+        0.22417799100870262,
+        0.021173883153320708,
+        210.63645794879392
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_04",
+        "purpose": "panel background",
+        "requested_oklch": [
+          0.22417799100870262,
+          0.021173883153320708,
+          210.63645794879392
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "elevated": {
+      "hex": "#19282B",
+      "rgb": [
+        25,
+        40,
+        43
+      ],
+      "oklch": [
+        0.26471014914369023,
+        0.02098458455236916,
+        211.41101186969803
+      ],
+      "requested_oklch": [
+        0.2641779910087026,
+        0.021173883153320708,
+        210.63645794879392
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_04",
+        "purpose": "elevated background",
+        "requested_oklch": [
+          0.2641779910087026,
+          0.021173883153320708,
+          210.63645794879392
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "muted": {
+      "hex": "#71A03D",
+      "rgb": [
+        113,
+        160,
+        61
+      ],
+      "oklch": [
+        0.650779591209957,
+        0.13915161473294546,
+        130.83312303146846
+      ],
+      "requested_oklch": [
+        0.6497101491436903,
+        0.13872050620010762,
+        130.76363735306128
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_16",
+        "purpose": "secondary text",
+        "requested_oklch": [
+          0.6497101491436903,
+          0.13872050620010762,
+          130.76363735306128
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "primary": {
+      "hex": "#FAB944",
+      "rgb": [
+        250,
+        185,
+        68
+      ],
+      "oklch": [
+        0.826261461035308,
+        0.14814764675481099,
+        78.3313196388848
+      ],
+      "weight": 339.0,
+      "origin": {
+        "source": "color_25",
+        "purpose": "link text across website surfaces",
+        "requested_oklch": [
+          0.826261461035308,
+          0.14814764675481099,
+          78.3313196388848
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "secondary": {
+      "hex": "#C17B60",
+      "rgb": [
+        193,
+        123,
+        96
+      ],
+      "oklch": [
+        0.6502334859904763,
+        0.09618693191973006,
+        41.79766443063562
+      ],
+      "requested_oklch": [
+        0.6497101491436903,
+        0.09659343659899884,
+        41.04066088806005
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_08",
+        "purpose": "secondary accent",
+        "requested_oklch": [
+          0.6497101491436903,
+          0.09659343659899884,
+          41.04066088806005
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "selection": {
+      "hex": "#3F2900",
+      "rgb": [
+        63,
+        41,
+        0
+      ],
+      "oklch": [
+        0.3001633112065101,
+        0.06267821843951635,
+        77.51298537555074
+      ],
+      "requested_oklch": [
+        0.3,
+        0.08148120571514605,
+        78.3313196388848
+      ],
+      "gamut_mapped": true,
+      "origin": {
+        "source": "color_25",
+        "purpose": "selection background",
+        "requested_oklch": [
+          0.3,
+          0.08148120571514605,
+          78.3313196388848
+        ],
+        "gamut_mapped": true,
+        "derived": true
+      }
+    },
+    "selection_text": {
+      "hex": "#FEFEFD",
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "oklch": [
+        0.9967476164609226,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "weight": 1752.0,
+      "origin": {
+        "source": "color_32",
+        "purpose": "selection text",
+        "requested_oklch": [
+          0.9967476164609226,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "border": {
+      "hex": "#58851E",
+      "rgb": [
+        88,
+        133,
+        30
+      ],
+      "oklch": [
+        0.5635744247766974,
+        0.13872050620010762,
+        130.76363735306128
+      ],
+      "weight": 102.0,
+      "origin": {
+        "source": "color_16",
+        "purpose": "control boundary",
+        "requested_oklch": [
+          0.5635744247766974,
+          0.13872050620010762,
+          130.76363735306128
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "warning": {
+      "hex": "#FCD157",
+      "rgb": [
+        252,
+        209,
+        87
+      ],
+      "oklch": [
+        0.8758983939346849,
+        0.1454246391130123,
+        89.4739009999732
+      ],
+      "weight": 336.0,
+      "origin": {
+        "source": "color_26",
+        "purpose": "status text",
+        "requested_oklch": [
+          0.8758983939346849,
+          0.1454246391130123,
+          89.4739009999732
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "error": {
+      "hex": "#C17B60",
+      "rgb": [
+        193,
+        123,
+        96
+      ],
+      "oklch": [
+        0.6502334859904763,
+        0.09618693191973006,
+        41.79766443063562
+      ],
+      "requested_oklch": [
+        0.6497101491436903,
+        0.09659343659899884,
+        41.04066088806005
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_08",
+        "purpose": "status text",
+        "requested_oklch": [
+          0.6497101491436903,
+          0.09659343659899884,
+          41.04066088806005
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "success": {
+      "hex": "#66A158",
+      "rgb": [
+        102,
+        161,
+        88
+      ],
+      "oklch": [
+        0.6504311901683735,
+        0.12077705817845454,
+        139.73582578389025
+      ],
+      "requested_oklch": [
+        0.6497101491436903,
+        0.1198009985306086,
+        139.7118933181198
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_10",
+        "purpose": "status text",
+        "requested_oklch": [
+          0.6497101491436903,
+          0.1198009985306086,
+          139.7118933181198
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "info": {
+      "hex": "#45A0B3",
+      "rgb": [
+        69,
+        160,
+        179
+      ],
+      "oklch": [
+        0.6585905369794794,
+        0.08984532757338741,
+        213.62213372867913
+      ],
+      "requested_oklch": [
+        0.6597101491436903,
+        0.09026021276204867,
+        213.21270084766007
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_14",
+        "purpose": "status text",
+        "requested_oklch": [
+          0.6597101491436903,
+          0.09026021276204867,
+          213.21270084766007
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "keyword": {
+      "hex": "#74B036",
+      "rgb": [
+        116,
+        176,
+        54
+      ],
+      "oklch": [
+        0.6917174507015675,
+        0.16435762462744305,
+        132.061574003127
+      ],
+      "weight": 117.0,
+      "origin": {
+        "source": "color_20",
+        "purpose": "code text",
+        "requested_oklch": [
+          0.6917174507015675,
+          0.16435762462744305,
+          132.061574003127
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "string": {
+      "hex": "#C17B60",
+      "rgb": [
+        193,
+        123,
+        96
+      ],
+      "oklch": [
+        0.6502334859904763,
+        0.09618693191973006,
+        41.79766443063562
+      ],
+      "requested_oklch": [
+        0.6497101491436903,
+        0.09659343659899884,
+        41.04066088806005
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_08",
+        "purpose": "code text",
+        "requested_oklch": [
+          0.6497101491436903,
+          0.09659343659899884,
+          41.04066088806005
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "number": {
+      "hex": "#FDF4C5",
+      "rgb": [
+        253,
+        244,
+        197
+      ],
+      "oklch": [
+        0.9626300243855826,
+        0.06132505878301384,
+        98.39081892105904
+      ],
+      "weight": 404.0,
+      "origin": {
+        "source": "color_31",
+        "purpose": "code text",
+        "requested_oklch": [
+          0.9626300243855826,
+          0.06132505878301384,
+          98.39081892105904
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "function": {
+      "hex": "#DC7019",
+      "rgb": [
+        220,
+        112,
+        25
+      ],
+      "oklch": [
+        0.6592435863491253,
+        0.1610200086385475,
+        52.123971013139546
+      ],
+      "requested_oklch": [
+        0.6597101491436903,
+        0.16138771265543309,
+        52.01514409005249
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_19",
+        "purpose": "code text",
+        "requested_oklch": [
+          0.6597101491436903,
+          0.16138771265543309,
+          52.01514409005249
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "type": {
+      "hex": "#45A0B3",
+      "rgb": [
+        69,
+        160,
+        179
+      ],
+      "oklch": [
+        0.6585905369794794,
+        0.08984532757338741,
+        213.62213372867913
+      ],
+      "requested_oklch": [
+        0.6597101491436903,
+        0.09026021276204867,
+        213.21270084766007
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_14",
+        "purpose": "code text",
+        "requested_oklch": [
+          0.6597101491436903,
+          0.09026021276204867,
+          213.21270084766007
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "operator": {
+      "hex": "#FAB944",
+      "rgb": [
+        250,
+        185,
+        68
+      ],
+      "oklch": [
+        0.826261461035308,
+        0.14814764675481099,
+        78.3313196388848
+      ],
+      "weight": 339.0,
+      "origin": {
+        "source": "color_25",
+        "purpose": "code text",
+        "requested_oklch": [
+          0.826261461035308,
+          0.14814764675481099,
+          78.3313196388848
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "constant": {
+      "hex": "#23B4B3",
+      "rgb": [
+        35,
+        180,
+        179
+      ],
+      "oklch": [
+        0.6997535168538075,
+        0.11333205925046307,
+        194.1357226199129
+      ],
+      "weight": 56.0,
+      "origin": {
+        "source": "color_21",
+        "purpose": "code text",
+        "requested_oklch": [
+          0.6997535168538075,
+          0.11333205925046307,
+          194.1357226199129
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "comment": {
+      "hex": "#71A03D",
+      "rgb": [
+        113,
+        160,
+        61
+      ],
+      "oklch": [
+        0.650779591209957,
+        0.13915161473294546,
+        130.83312303146846
+      ],
+      "requested_oklch": [
+        0.6497101491436903,
+        0.13872050620010762,
+        130.76363735306128
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_16",
+        "purpose": "code text",
+        "requested_oklch": [
+          0.6497101491436903,
+          0.13872050620010762,
+          130.76363735306128
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "nav_bg": {
+      "hex": "#0A1315",
+      "rgb": [
+        10,
+        19,
+        21
+      ],
+      "oklch": [
+        0.17877596018329137,
+        0.014031370739527444,
+        213.01555746374004
+      ],
+      "requested_oklch": [
+        0.18,
+        0.01361178202713474,
+        210.63645794879392
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_04",
+        "purpose": "nav surface",
+        "requested_oklch": [
+          0.18,
+          0.01361178202713474,
+          210.63645794879392
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "nav_text": {
+      "hex": "#FEFEFD",
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "oklch": [
+        0.9967476164609226,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "weight": 1752.0,
+      "origin": {
+        "source": "color_32",
+        "purpose": "nav text",
+        "requested_oklch": [
+          0.9967476164609226,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "nav_muted": {
+      "hex": "#5E8B26",
+      "rgb": [
+        94,
+        139,
+        38
+      ],
+      "oklch": [
+        0.583494815912046,
+        0.13833039795590263,
+        130.6508921930504
+      ],
+      "requested_oklch": [
+        0.5837759601832914,
+        0.13872050620010762,
+        130.76363735306128
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_16",
+        "purpose": "nav muted",
+        "requested_oklch": [
+          0.5837759601832914,
+          0.13872050620010762,
+          130.76363735306128
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "nav_border": {
+      "hex": "#5B8822",
+      "rgb": [
+        91,
+        136,
+        34
+      ],
+      "oklch": [
+        0.5735438376878162,
+        0.13859085632214466,
+        130.69820730847965
+      ],
+      "requested_oklch": [
+        0.5735744247766974,
+        0.13872050620010762,
+        130.76363735306128
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_16",
+        "purpose": "nav border",
+        "requested_oklch": [
+          0.5735744247766974,
+          0.13872050620010762,
+          130.76363735306128
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "hero_bg": {
+      "hex": "#131C1E",
+      "rgb": [
+        19,
+        28,
+        30
+      ],
+      "oklch": [
+        0.2185284520587063,
+        0.013646777919387095,
+        212.80928581911974
+      ],
+      "requested_oklch": [
+        0.22,
+        0.01361178202713474,
+        210.63645794879392
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_04",
+        "purpose": "hero surface",
+        "requested_oklch": [
+          0.22,
+          0.01361178202713474,
+          210.63645794879392
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "hero_text": {
+      "hex": "#FEFEFD",
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "oklch": [
+        0.9967476164609226,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "weight": 1752.0,
+      "origin": {
+        "source": "color_32",
+        "purpose": "hero text",
+        "requested_oklch": [
+          0.9967476164609226,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "hero_muted": {
+      "hex": "#669431",
+      "rgb": [
+        102,
+        148,
+        49
+      ],
+      "oklch": [
+        0.6125082755892926,
+        0.1381910814949829,
+        130.8524519724573
+      ],
+      "requested_oklch": [
+        0.6135284520587063,
+        0.13872050620010762,
+        130.76363735306128
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_16",
+        "purpose": "hero muted",
+        "requested_oklch": [
+          0.6135284520587063,
+          0.13872050620010762,
+          130.76363735306128
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "hero_border": {
+      "hex": "#5B8822",
+      "rgb": [
+        91,
+        136,
+        34
+      ],
+      "oklch": [
+        0.5735438376878162,
+        0.13859085632214466,
+        130.69820730847965
+      ],
+      "requested_oklch": [
+        0.5735744247766974,
+        0.13872050620010762,
+        130.76363735306128
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_16",
+        "purpose": "hero border",
+        "requested_oklch": [
+          0.5735744247766974,
+          0.13872050620010762,
+          130.76363735306128
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "card_bg": {
+      "hex": "#182123",
+      "rgb": [
+        24,
+        33,
+        35
+      ],
+      "oklch": [
+        0.23988948000852744,
+        0.013439365666457256,
+        212.7466222074436
+      ],
+      "requested_oklch": [
+        0.24,
+        0.01361178202713474,
+        210.63645794879392
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_04",
+        "purpose": "card surface",
+        "requested_oklch": [
+          0.24,
+          0.01361178202713474,
+          210.63645794879392
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "card_text": {
+      "hex": "#FEFEFD",
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "oklch": [
+        0.9967476164609226,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "weight": 1752.0,
+      "origin": {
+        "source": "color_32",
+        "purpose": "card text",
+        "requested_oklch": [
+          0.9967476164609226,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "card_muted": {
+      "hex": "#6A9835",
+      "rgb": [
+        106,
+        152,
+        53
+      ],
+      "oklch": [
+        0.6255252182976216,
+        0.138391910185752,
+        130.71968110077376
+      ],
+      "requested_oklch": [
+        0.6248894800085274,
+        0.13872050620010762,
+        130.76363735306128
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_16",
+        "purpose": "card muted",
+        "requested_oklch": [
+          0.6248894800085274,
+          0.13872050620010762,
+          130.76363735306128
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "card_border": {
+      "hex": "#5B8822",
+      "rgb": [
+        91,
+        136,
+        34
+      ],
+      "oklch": [
+        0.5735438376878162,
+        0.13859085632214466,
+        130.69820730847965
+      ],
+      "requested_oklch": [
+        0.5735744247766974,
+        0.13872050620010762,
+        130.76363735306128
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_16",
+        "purpose": "card border",
+        "requested_oklch": [
+          0.5735744247766974,
+          0.13872050620010762,
+          130.76363735306128
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "input_bg": {
+      "hex": "#070F11",
+      "rgb": [
+        7,
+        15,
+        17
+      ],
+      "oklch": [
+        0.1610199021019265,
+        0.013335199750458942,
+        214.38712798447384
+      ],
+      "requested_oklch": [
+        0.16,
+        0.01361178202713474,
+        210.63645794879392
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_04",
+        "purpose": "input surface",
+        "requested_oklch": [
+          0.16,
+          0.01361178202713474,
+          210.63645794879392
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "input_text": {
+      "hex": "#FEFEFD",
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "oklch": [
+        0.9967476164609226,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "weight": 1752.0,
+      "origin": {
+        "source": "color_32",
+        "purpose": "input text",
+        "requested_oklch": [
+          0.9967476164609226,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "input_muted": {
+      "hex": "#5B8822",
+      "rgb": [
+        91,
+        136,
+        34
+      ],
+      "oklch": [
+        0.5735438376878162,
+        0.13859085632214466,
+        130.69820730847965
+      ],
+      "requested_oklch": [
+        0.5735744247766974,
+        0.13872050620010762,
+        130.76363735306128
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_16",
+        "purpose": "input muted",
+        "requested_oklch": [
+          0.5735744247766974,
+          0.13872050620010762,
+          130.76363735306128
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "input_border": {
+      "hex": "#5B8822",
+      "rgb": [
+        91,
+        136,
+        34
+      ],
+      "oklch": [
+        0.5735438376878162,
+        0.13859085632214466,
+        130.69820730847965
+      ],
+      "requested_oklch": [
+        0.5735744247766974,
+        0.13872050620010762,
+        130.76363735306128
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_16",
+        "purpose": "input border",
+        "requested_oklch": [
+          0.5735744247766974,
+          0.13872050620010762,
+          130.76363735306128
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "dialog_bg": {
+      "hex": "#212B2D",
+      "rgb": [
+        33,
+        43,
+        45
+      ],
+      "oklch": [
+        0.28048081014911697,
+        0.01432643895496638,
+        211.15011964064803
+      ],
+      "requested_oklch": [
+        0.28,
+        0.01361178202713474,
+        210.63645794879392
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_04",
+        "purpose": "dialog surface",
+        "requested_oklch": [
+          0.28,
+          0.01361178202713474,
+          210.63645794879392
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "dialog_text": {
+      "hex": "#FEFEFD",
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "oklch": [
+        0.9967476164609226,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "weight": 1752.0,
+      "origin": {
+        "source": "color_32",
+        "purpose": "dialog text",
+        "requested_oklch": [
+          0.9967476164609226,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "dialog_muted": {
+      "hex": "#76A542",
+      "rgb": [
+        118,
+        165,
+        66
+      ],
+      "oklch": [
+        0.6668583699995783,
+        0.139201605142296,
+        130.70071677451546
+      ],
+      "requested_oklch": [
+        0.665480810149117,
+        0.13872050620010762,
+        130.76363735306128
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_16",
+        "purpose": "dialog muted",
+        "requested_oklch": [
+          0.665480810149117,
+          0.13872050620010762,
+          130.76363735306128
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "dialog_border": {
+      "hex": "#5B8822",
+      "rgb": [
+        91,
+        136,
+        34
+      ],
+      "oklch": [
+        0.5735438376878162,
+        0.13859085632214466,
+        130.69820730847965
+      ],
+      "requested_oklch": [
+        0.5735744247766974,
+        0.13872050620010762,
+        130.76363735306128
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_16",
+        "purpose": "dialog border",
+        "requested_oklch": [
+          0.5735744247766974,
+          0.13872050620010762,
+          130.76363735306128
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "table_bg": {
+      "hex": "#0F1819",
+      "rgb": [
+        15,
+        24,
+        25
+      ],
+      "oklch": [
+        0.20061575823852093,
+        0.013383840709028172,
+        204.6853108958501
+      ],
+      "requested_oklch": [
+        0.2,
+        0.01361178202713474,
+        210.63645794879392
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_04",
+        "purpose": "table surface",
+        "requested_oklch": [
+          0.2,
+          0.01361178202713474,
+          210.63645794879392
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "table_text": {
+      "hex": "#FEFEFD",
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "oklch": [
+        0.9967476164609226,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "weight": 1752.0,
+      "origin": {
+        "source": "color_32",
+        "purpose": "table text",
+        "requested_oklch": [
+          0.9967476164609226,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "table_muted": {
+      "hex": "#5E8C27",
+      "rgb": [
+        94,
+        140,
+        39
+      ],
+      "oklch": [
+        0.5861575690263616,
+        0.13898537773572217,
+        130.95675813264526
+      ],
+      "requested_oklch": [
+        0.585615758238521,
+        0.13872050620010762,
+        130.76363735306128
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_16",
+        "purpose": "table muted",
+        "requested_oklch": [
+          0.585615758238521,
+          0.13872050620010762,
+          130.76363735306128
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "table_border": {
+      "hex": "#5B8822",
+      "rgb": [
+        91,
+        136,
+        34
+      ],
+      "oklch": [
+        0.5735438376878162,
+        0.13859085632214466,
+        130.69820730847965
+      ],
+      "requested_oklch": [
+        0.5735744247766974,
+        0.13872050620010762,
+        130.76363735306128
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_16",
+        "purpose": "table border",
+        "requested_oklch": [
+          0.5735744247766974,
+          0.13872050620010762,
+          130.76363735306128
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "footer_bg": {
+      "hex": "#040B0C",
+      "rgb": [
+        4,
+        11,
+        12
+      ],
+      "oklch": [
+        0.14145712320321835,
+        0.013358614326733404,
+        205.13830653174338
+      ],
+      "requested_oklch": [
+        0.14,
+        0.01361178202713474,
+        210.63645794879392
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_04",
+        "purpose": "footer surface",
+        "requested_oklch": [
+          0.14,
+          0.01361178202713474,
+          210.63645794879392
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "footer_text": {
+      "hex": "#FEFEFD",
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "oklch": [
+        0.9967476164609226,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "weight": 1752.0,
+      "origin": {
+        "source": "color_32",
+        "purpose": "footer text",
+        "requested_oklch": [
+          0.9967476164609226,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "footer_muted": {
+      "hex": "#58851E",
+      "rgb": [
+        88,
+        133,
+        30
+      ],
+      "oklch": [
+        0.5635744247766974,
+        0.13872050620010762,
+        130.76363735306128
+      ],
+      "weight": 102.0,
+      "origin": {
+        "source": "color_16",
+        "purpose": "footer muted",
+        "requested_oklch": [
+          0.5635744247766974,
+          0.13872050620010762,
+          130.76363735306128
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "footer_border": {
+      "hex": "#5B8822",
+      "rgb": [
+        91,
+        136,
+        34
+      ],
+      "oklch": [
+        0.5735438376878162,
+        0.13859085632214466,
+        130.69820730847965
+      ],
+      "requested_oklch": [
+        0.5735744247766974,
+        0.13872050620010762,
+        130.76363735306128
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_16",
+        "purpose": "footer border",
+        "requested_oklch": [
+          0.5735744247766974,
+          0.13872050620010762,
+          130.76363735306128
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "primary_rest_bg": {
+      "hex": "#352200",
+      "rgb": [
+        53,
+        34,
+        0
+      ],
+      "oklch": [
+        0.2689085284040626,
+        0.056090974340874594,
+        77.81222433962598
+      ],
+      "requested_oklch": [
+        0.27,
+        0.1185181174038488,
+        78.3313196388848
+      ],
+      "gamut_mapped": true,
+      "origin": {
+        "source": "color_25",
+        "purpose": "primary_rest fill",
+        "requested_oklch": [
+          0.27,
+          0.1185181174038488,
+          78.3313196388848
+        ],
+        "gamut_mapped": true,
+        "derived": true
+      }
+    },
+    "primary_rest_text": {
+      "hex": "#FEFEFD",
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "oklch": [
+        0.9967476164609226,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "weight": 1752.0,
+      "origin": {
+        "source": "color_32",
+        "purpose": "primary_rest label",
+        "requested_oklch": [
+          0.9967476164609226,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "primary_rest_border": {
+      "hex": "#FAB944",
+      "rgb": [
+        250,
+        185,
+        68
+      ],
+      "oklch": [
+        0.826261461035308,
+        0.14814764675481099,
+        78.3313196388848
+      ],
+      "weight": 339.0,
+      "origin": {
+        "source": "color_25",
+        "purpose": "primary rest border",
+        "requested_oklch": [
+          0.826261461035308,
+          0.14814764675481099,
+          78.3313196388848
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "primary_hover_bg": {
+      "hex": "#452E00",
+      "rgb": [
+        69,
+        46,
+        0
+      ],
+      "oklch": [
+        0.3203875943519528,
+        0.06662318203843844,
+        78.71047782958227
+      ],
+      "requested_oklch": [
+        0.32,
+        0.1185181174038488,
+        78.3313196388848
+      ],
+      "gamut_mapped": true,
+      "origin": {
+        "source": "color_25",
+        "purpose": "primary_hover fill",
+        "requested_oklch": [
+          0.32,
+          0.1185181174038488,
+          78.3313196388848
+        ],
+        "gamut_mapped": true,
+        "derived": true
+      }
+    },
+    "primary_hover_text": {
+      "hex": "#FEFEFD",
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "oklch": [
+        0.9967476164609226,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "weight": 1752.0,
+      "origin": {
+        "source": "color_32",
+        "purpose": "primary_hover label",
+        "requested_oklch": [
+          0.9967476164609226,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "primary_hover_border": {
+      "hex": "#FAB944",
+      "rgb": [
+        250,
+        185,
+        68
+      ],
+      "oklch": [
+        0.826261461035308,
+        0.14814764675481099,
+        78.3313196388848
+      ],
+      "weight": 339.0,
+      "origin": {
+        "source": "color_25",
+        "purpose": "primary hover border",
+        "requested_oklch": [
+          0.826261461035308,
+          0.14814764675481099,
+          78.3313196388848
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "primary_pressed_bg": {
+      "hex": "#261700",
+      "rgb": [
+        38,
+        23,
+        0
+      ],
+      "oklch": [
+        0.21893404943800052,
+        0.045780772690797306,
+        77.13583888069101
+      ],
+      "requested_oklch": [
+        0.22,
+        0.1185181174038488,
+        78.3313196388848
+      ],
+      "gamut_mapped": true,
+      "origin": {
+        "source": "color_25",
+        "purpose": "primary_pressed fill",
+        "requested_oklch": [
+          0.22,
+          0.1185181174038488,
+          78.3313196388848
+        ],
+        "gamut_mapped": true,
+        "derived": true
+      }
+    },
+    "primary_pressed_text": {
+      "hex": "#FEFEFD",
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "oklch": [
+        0.9967476164609226,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "weight": 1752.0,
+      "origin": {
+        "source": "color_32",
+        "purpose": "primary_pressed label",
+        "requested_oklch": [
+          0.9967476164609226,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "primary_pressed_border": {
+      "hex": "#FAB944",
+      "rgb": [
+        250,
+        185,
+        68
+      ],
+      "oklch": [
+        0.826261461035308,
+        0.14814764675481099,
+        78.3313196388848
+      ],
+      "weight": 339.0,
+      "origin": {
+        "source": "color_25",
+        "purpose": "primary pressed border",
+        "requested_oklch": [
+          0.826261461035308,
+          0.14814764675481099,
+          78.3313196388848
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "primary_disabled_bg": {
+      "hex": "#201300",
+      "rgb": [
+        32,
+        19,
+        0
+      ],
+      "oklch": [
+        0.19919486040464557,
+        0.04152857137701469,
+        77.95457217147903
+      ],
+      "requested_oklch": [
+        0.2,
+        0.1185181174038488,
+        78.3313196388848
+      ],
+      "gamut_mapped": true,
+      "origin": {
+        "source": "color_25",
+        "purpose": "primary_disabled fill",
+        "requested_oklch": [
+          0.2,
+          0.1185181174038488,
+          78.3313196388848
+        ],
+        "gamut_mapped": true,
+        "derived": true
+      }
+    },
+    "primary_disabled_text": {
+      "hex": "#FEFEFD",
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "oklch": [
+        0.9967476164609226,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "weight": 1752.0,
+      "origin": {
+        "source": "color_32",
+        "purpose": "primary_disabled label",
+        "requested_oklch": [
+          0.9967476164609226,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "primary_disabled_border": {
+      "hex": "#FAB944",
+      "rgb": [
+        250,
+        185,
+        68
+      ],
+      "oklch": [
+        0.826261461035308,
+        0.14814764675481099,
+        78.3313196388848
+      ],
+      "weight": 339.0,
+      "origin": {
+        "source": "color_25",
+        "purpose": "primary disabled border",
+        "requested_oklch": [
+          0.826261461035308,
+          0.14814764675481099,
+          78.3313196388848
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "secondary_rest_bg": {
+      "hex": "#441603",
+      "rgb": [
+        68,
+        22,
+        3
+      ],
+      "oklch": [
+        0.2704754797842942,
+        0.07691385173342491,
+        41.513267646968465
+      ],
+      "requested_oklch": [
+        0.27,
+        0.07727474927919908,
+        41.04066088806005
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_08",
+        "purpose": "secondary_rest fill",
+        "requested_oklch": [
+          0.27,
+          0.07727474927919908,
+          41.04066088806005
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "secondary_rest_text": {
+      "hex": "#FEFEFD",
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "oklch": [
+        0.9967476164609226,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "weight": 1752.0,
+      "origin": {
+        "source": "color_32",
+        "purpose": "secondary_rest label",
+        "requested_oklch": [
+          0.9967476164609226,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "secondary_rest_border": {
+      "hex": "#AF6A50",
+      "rgb": [
+        175,
+        106,
+        80
+      ],
+      "oklch": [
+        0.5941634620621424,
+        0.09668966333857958,
+        41.28439590631277
+      ],
+      "requested_oklch": [
+        0.5927878655820829,
+        0.09659343659899884,
+        41.04066088806005
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_08",
+        "purpose": "secondary rest border",
+        "requested_oklch": [
+          0.5927878655820829,
+          0.09659343659899884,
+          41.04066088806005
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "secondary_hover_bg": {
+      "hex": "#522310",
+      "rgb": [
+        82,
+        35,
+        16
+      ],
+      "oklch": [
+        0.3195763642188873,
+        0.07644402734391935,
+        41.47756633897157
+      ],
+      "requested_oklch": [
+        0.32,
+        0.07727474927919908,
+        41.04066088806005
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_08",
+        "purpose": "secondary_hover fill",
+        "requested_oklch": [
+          0.32,
+          0.07727474927919908,
+          41.04066088806005
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "secondary_hover_text": {
+      "hex": "#FEFEFD",
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "oklch": [
+        0.9967476164609226,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "weight": 1752.0,
+      "origin": {
+        "source": "color_32",
+        "purpose": "secondary_hover label",
+        "requested_oklch": [
+          0.9967476164609226,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "secondary_hover_border": {
+      "hex": "#AF6A50",
+      "rgb": [
+        175,
+        106,
+        80
+      ],
+      "oklch": [
+        0.5941634620621424,
+        0.09668966333857958,
+        41.28439590631277
+      ],
+      "requested_oklch": [
+        0.5927878655820829,
+        0.09659343659899884,
+        41.04066088806005
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_08",
+        "purpose": "secondary hover border",
+        "requested_oklch": [
+          0.5927878655820829,
+          0.09659343659899884,
+          41.04066088806005
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "secondary_pressed_bg": {
+      "hex": "#330C00",
+      "rgb": [
+        51,
+        12,
+        0
+      ],
+      "oklch": [
+        0.22014694834589174,
+        0.0676701691419785,
+        41.04164336941976
+      ],
+      "requested_oklch": [
+        0.22,
+        0.07727474927919908,
+        41.04066088806005
+      ],
+      "gamut_mapped": true,
+      "origin": {
+        "source": "color_08",
+        "purpose": "secondary_pressed fill",
+        "requested_oklch": [
+          0.22,
+          0.07727474927919908,
+          41.04066088806005
+        ],
+        "gamut_mapped": true,
+        "derived": true
+      }
+    },
+    "secondary_pressed_text": {
+      "hex": "#FEFEFD",
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "oklch": [
+        0.9967476164609226,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "weight": 1752.0,
+      "origin": {
+        "source": "color_32",
+        "purpose": "secondary_pressed label",
+        "requested_oklch": [
+          0.9967476164609226,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "secondary_pressed_border": {
+      "hex": "#AF6A50",
+      "rgb": [
+        175,
+        106,
+        80
+      ],
+      "oklch": [
+        0.5941634620621424,
+        0.09668966333857958,
+        41.28439590631277
+      ],
+      "requested_oklch": [
+        0.5927878655820829,
+        0.09659343659899884,
+        41.04066088806005
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_08",
+        "purpose": "secondary pressed border",
+        "requested_oklch": [
+          0.5927878655820829,
+          0.09659343659899884,
+          41.04066088806005
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "secondary_disabled_bg": {
+      "hex": "#2C0900",
+      "rgb": [
+        44,
+        9,
+        0
+      ],
+      "oklch": [
+        0.2006127490051852,
+        0.06201843369386755,
+        40.75208902797374
+      ],
+      "requested_oklch": [
+        0.2,
+        0.07727474927919908,
+        41.04066088806005
+      ],
+      "gamut_mapped": true,
+      "origin": {
+        "source": "color_08",
+        "purpose": "secondary_disabled fill",
+        "requested_oklch": [
+          0.2,
+          0.07727474927919908,
+          41.04066088806005
+        ],
+        "gamut_mapped": true,
+        "derived": true
+      }
+    },
+    "secondary_disabled_text": {
+      "hex": "#FEFEFD",
+      "rgb": [
+        254,
+        254,
+        253
+      ],
+      "oklch": [
+        0.9967476164609226,
+        0.0013150600748799489,
+        106.4234400220998
+      ],
+      "weight": 1752.0,
+      "origin": {
+        "source": "color_32",
+        "purpose": "secondary_disabled label",
+        "requested_oklch": [
+          0.9967476164609226,
+          0.0013150600748799489,
+          106.4234400220998
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "secondary_disabled_border": {
+      "hex": "#AF6A50",
+      "rgb": [
+        175,
+        106,
+        80
+      ],
+      "oklch": [
+        0.5941634620621424,
+        0.09668966333857958,
+        41.28439590631277
+      ],
+      "requested_oklch": [
+        0.5927878655820829,
+        0.09659343659899884,
+        41.04066088806005
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_08",
+        "purpose": "secondary disabled border",
+        "requested_oklch": [
+          0.5927878655820829,
+          0.09659343659899884,
+          41.04066088806005
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "success_bg": {
+      "hex": "#091B05",
+      "rgb": [
+        9,
+        27,
+        5
+      ],
+      "oklch": [
+        0.19980533735122594,
+        0.04838609091083989,
+        139.39722797273845
+      ],
+      "requested_oklch": [
+        0.2,
+        0.04792039941224344,
+        139.7118933181198
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_10",
+        "purpose": "success message fill",
+        "requested_oklch": [
+          0.2,
+          0.04792039941224344,
+          139.7118933181198
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "success_text": {
+      "hex": "#569048",
+      "rgb": [
+        86,
+        144,
+        72
+      ],
+      "oklch": [
+        0.5957621087734326,
+        0.12035792074357587,
+        139.70894193713556
+      ],
+      "requested_oklch": [
+        0.594805337351226,
+        0.1198009985306086,
+        139.7118933181198
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_10",
+        "purpose": "success message text",
+        "requested_oklch": [
+          0.594805337351226,
+          0.1198009985306086,
+          139.7118933181198
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "success_border": {
+      "hex": "#508942",
+      "rgb": [
+        80,
+        137,
+        66
+      ],
+      "oklch": [
+        0.5733676627316947,
+        0.11919435178882336,
+        139.662360253629
+      ],
+      "requested_oklch": [
+        0.5739484882280315,
+        0.1198009985306086,
+        139.7118933181198
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_10",
+        "purpose": "success border",
+        "requested_oklch": [
+          0.5739484882280315,
+          0.1198009985306086,
+          139.7118933181198
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "warning_bg": {
+      "hex": "#1D1500",
+      "rgb": [
+        29,
+        21,
+        0
+      ],
+      "oklch": [
+        0.2000858795690522,
+        0.04089973354477444,
+        90.837169519424
+      ],
+      "requested_oklch": [
+        0.2,
+        0.05816985564520492,
+        89.4739009999732
+      ],
+      "gamut_mapped": true,
+      "origin": {
+        "source": "color_26",
+        "purpose": "warning message fill",
+        "requested_oklch": [
+          0.2,
+          0.05816985564520492,
+          89.4739009999732
+        ],
+        "gamut_mapped": true,
+        "derived": true
+      }
+    },
+    "warning_text": {
+      "hex": "#FCD157",
+      "rgb": [
+        252,
+        209,
+        87
+      ],
+      "oklch": [
+        0.8758983939346849,
+        0.1454246391130123,
+        89.4739009999732
+      ],
+      "weight": 336.0,
+      "origin": {
+        "source": "color_26",
+        "purpose": "warning message text",
+        "requested_oklch": [
+          0.8758983939346849,
+          0.1454246391130123,
+          89.4739009999732
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "warning_border": {
+      "hex": "#FCD157",
+      "rgb": [
+        252,
+        209,
+        87
+      ],
+      "oklch": [
+        0.8758983939346849,
+        0.1454246391130123,
+        89.4739009999732
+      ],
+      "weight": 336.0,
+      "origin": {
+        "source": "color_26",
+        "purpose": "warning border",
+        "requested_oklch": [
+          0.8758983939346849,
+          0.1454246391130123,
+          89.4739009999732
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "error_bg": {
+      "hex": "#240F08",
+      "rgb": [
+        36,
+        15,
+        8
+      ],
+      "oklch": [
+        0.1982163270113318,
+        0.03820301003576701,
+        39.37008985215489
+      ],
+      "requested_oklch": [
+        0.2,
+        0.03863737463959954,
+        41.04066088806005
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_08",
+        "purpose": "error message fill",
+        "requested_oklch": [
+          0.2,
+          0.03863737463959954,
+          41.04066088806005
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "error_text": {
+      "hex": "#B26D53",
+      "rgb": [
+        178,
+        109,
+        83
+      ],
+      "oklch": [
+        0.6039344352346339,
+        0.09629846579848701,
+        41.302855907467745
+      ],
+      "requested_oklch": [
+        0.6032163270113318,
+        0.09659343659899884,
+        41.04066088806005
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_08",
+        "purpose": "error message text",
+        "requested_oklch": [
+          0.6032163270113318,
+          0.09659343659899884,
+          41.04066088806005
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "error_border": {
+      "hex": "#AF6A50",
+      "rgb": [
+        175,
+        106,
+        80
+      ],
+      "oklch": [
+        0.5941634620621424,
+        0.09668966333857958,
+        41.28439590631277
+      ],
+      "requested_oklch": [
+        0.5927878655820829,
+        0.09659343659899884,
+        41.04066088806005
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_08",
+        "purpose": "error border",
+        "requested_oklch": [
+          0.5927878655820829,
+          0.09659343659899884,
+          41.04066088806005
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "info_bg": {
+      "hex": "#001A1F",
+      "rgb": [
+        0,
+        26,
+        31
+      ],
+      "oklch": [
+        0.1998188831040133,
+        0.03476119139312727,
+        211.6020387586816
+      ],
+      "requested_oklch": [
+        0.2,
+        0.03610408510481947,
+        213.21270084766007
+      ],
+      "gamut_mapped": true,
+      "origin": {
+        "source": "color_14",
+        "purpose": "info message fill",
+        "requested_oklch": [
+          0.2,
+          0.03610408510481947,
+          213.21270084766007
+        ],
+        "gamut_mapped": true,
+        "derived": true
+      }
+    },
+    "info_text": {
+      "hex": "#2D8C9F",
+      "rgb": [
+        45,
+        140,
+        159
+      ],
+      "oklch": [
+        0.593757048446143,
+        0.09022934186459206,
+        213.86902717783715
+      ],
+      "requested_oklch": [
+        0.5948188831040133,
+        0.09026021276204867,
+        213.21270084766007
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_14",
+        "purpose": "info message text",
+        "requested_oklch": [
+          0.5948188831040133,
+          0.09026021276204867,
+          213.21270084766007
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "info_border": {
+      "hex": "#27889A",
+      "rgb": [
+        39,
+        136,
+        154
+      ],
+      "oklch": [
+        0.5800497328386647,
+        0.09009933388600533,
+        212.93342704075184
+      ],
+      "requested_oklch": [
+        0.5802208461794791,
+        0.09026021276204867,
+        213.21270084766007
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_14",
+        "purpose": "info border",
+        "requested_oklch": [
+          0.5802208461794791,
+          0.09026021276204867,
+          213.21270084766007
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "link_hover": {
+      "hex": "#FAB944",
+      "rgb": [
+        250,
+        185,
+        68
+      ],
+      "oklch": [
+        0.826261461035308,
+        0.14814764675481099,
+        78.3313196388848
+      ],
+      "weight": 339.0,
+      "origin": {
+        "source": "color_25",
+        "purpose": "link hover",
+        "requested_oklch": [
+          0.826261461035308,
+          0.14814764675481099,
+          78.3313196388848
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    },
+    "link_visited": {
+      "hex": "#D78F74",
+      "rgb": [
+        215,
+        143,
+        116
+      ],
+      "oklch": [
+        0.7162190746244739,
+        0.0961212294522168,
+        41.33051152967102
+      ],
+      "requested_oklch": [
+        0.7153875943519528,
+        0.09659343659899884,
+        41.04066088806005
+      ],
+      "gamut_mapped": false,
+      "origin": {
+        "source": "color_08",
+        "purpose": "link visited",
+        "requested_oklch": [
+          0.7153875943519528,
+          0.09659343659899884,
+          41.04066088806005
+        ],
+        "gamut_mapped": false,
+        "derived": true
+      }
+    },
+    "focus": {
+      "hex": "#FAB944",
+      "rgb": [
+        250,
+        185,
+        68
+      ],
+      "oklch": [
+        0.826261461035308,
+        0.14814764675481099,
+        78.3313196388848
+      ],
+      "weight": 339.0,
+      "origin": {
+        "source": "color_25",
+        "purpose": "focus",
+        "requested_oklch": [
+          0.826261461035308,
+          0.14814764675481099,
+          78.3313196388848
+        ],
+        "gamut_mapped": false,
+        "derived": false
+      }
+    }
+  },
+  "checks": [
+    {
+      "foreground": "foreground",
+      "background": "background",
+      "ratio": 18.399575327248762,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "muted",
+      "background": "background",
+      "ratio": 6.010579290597855,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "background",
+      "ratio": 10.688478967556174,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "secondary",
+      "background": "background",
+      "ratio": 5.543813165543577,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "selection_text",
+      "background": "selection",
+      "ratio": 13.61370466788887,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "border",
+      "background": "background",
+      "ratio": 4.234110571931991,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "warning",
+      "background": "background",
+      "ratio": 12.730061587906887,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "error",
+      "background": "background",
+      "ratio": 5.543813165543577,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "success",
+      "background": "background",
+      "ratio": 6.015827087212587,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "info",
+      "background": "background",
+      "ratio": 6.12933235796299,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "keyword",
+      "background": "background",
+      "ratio": 7.078792669750073,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "string",
+      "background": "background",
+      "ratio": 5.543813165543577,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "number",
+      "background": "background",
+      "ratio": 16.731881910739737,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "function",
+      "background": "background",
+      "ratio": 5.6370391873021015,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "type",
+      "background": "background",
+      "ratio": 6.12933235796299,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "operator",
+      "background": "background",
+      "ratio": 10.688478967556174,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "constant",
+      "background": "background",
+      "ratio": 7.295156257501638,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "comment",
+      "background": "background",
+      "ratio": 6.010579290597855,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "nav_text",
+      "background": "nav_bg",
+      "ratio": 18.63158935236891,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "nav_muted",
+      "background": "nav_bg",
+      "ratio": 4.653044118284819,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "nav_border",
+      "background": "nav_bg",
+      "ratio": 4.467367782767089,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "hero_text",
+      "background": "hero_bg",
+      "ratio": 17.16179254345234,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "hero_muted",
+      "background": "hero_bg",
+      "ratio": 4.8206320341073114,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "hero_border",
+      "background": "hero_bg",
+      "ratio": 4.114948953262728,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "card_text",
+      "background": "card_bg",
+      "ratio": 16.249041668496297,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "card_muted",
+      "background": "card_bg",
+      "ratio": 4.806519456943054,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "card_border",
+      "background": "card_bg",
+      "ratio": 3.896095168147898,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "input_text",
+      "background": "input_bg",
+      "ratio": 19.170991040803017,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "input_muted",
+      "background": "input_bg",
+      "ratio": 4.596702198597498,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "input_border",
+      "background": "input_bg",
+      "ratio": 4.596702198597498,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "dialog_text",
+      "background": "dialog_bg",
+      "ratio": 14.370020835008805,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "dialog_muted",
+      "background": "dialog_bg",
+      "ratio": 4.99338344155866,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "dialog_border",
+      "background": "dialog_bg",
+      "ratio": 3.4455551215681957,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "table_text",
+      "background": "table_bg",
+      "ratio": 17.8620405168524,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "table_muted",
+      "background": "table_bg",
+      "ratio": 4.511923278186095,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "table_border",
+      "background": "table_bg",
+      "ratio": 4.282850100993725,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "footer_text",
+      "background": "footer_bg",
+      "ratio": 19.66220041874954,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "footer_muted",
+      "background": "footer_bg",
+      "ratio": 4.52466587841196,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "footer_border",
+      "background": "footer_bg",
+      "ratio": 4.714481358932649,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_rest_text",
+      "background": "primary_rest_bg",
+      "ratio": 15.076929710152635,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary_rest_border",
+      "background": "primary_rest_bg",
+      "ratio": 8.758324213257017,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_hover_text",
+      "background": "primary_hover_bg",
+      "ratio": 12.658709437407568,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary_hover_border",
+      "background": "primary_hover_bg",
+      "ratio": 7.3535582844545475,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_pressed_text",
+      "background": "primary_pressed_bg",
+      "ratio": 17.269354487341054,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary_pressed_border",
+      "background": "primary_pressed_bg",
+      "ratio": 10.031923505748482,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_disabled_text",
+      "background": "primary_disabled_bg",
+      "ratio": 18.02336557273026,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary_disabled_border",
+      "background": "primary_disabled_bg",
+      "ratio": 10.46993533396451,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_rest_text",
+      "background": "secondary_rest_bg",
+      "ratio": 15.27949988818361,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_rest_border",
+      "background": "secondary_rest_bg",
+      "ratio": 3.671670647596376,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_hover_text",
+      "background": "secondary_hover_bg",
+      "ratio": 12.95141717601929,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_hover_border",
+      "background": "secondary_hover_bg",
+      "ratio": 3.112231332043853,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_pressed_text",
+      "background": "secondary_pressed_bg",
+      "ratio": 17.437338181488776,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_pressed_border",
+      "background": "secondary_pressed_bg",
+      "ratio": 4.1902001532587425,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_disabled_text",
+      "background": "secondary_disabled_bg",
+      "ratio": 18.155201517510392,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_disabled_border",
+      "background": "secondary_disabled_bg",
+      "ratio": 4.362703033532627,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "success_text",
+      "background": "success_bg",
+      "ratio": 4.680139126693018,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "success_border",
+      "background": "success_bg",
+      "ratio": 4.2696329403679005,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "warning_text",
+      "background": "warning_bg",
+      "ratio": 12.416628384643204,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "warning_border",
+      "background": "warning_bg",
+      "ratio": 12.416628384643204,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "error_text",
+      "background": "error_bg",
+      "ratio": 4.538999192941496,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "error_border",
+      "background": "error_bg",
+      "ratio": 4.360144588565066,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "info_text",
+      "background": "info_bg",
+      "ratio": 4.593656337851663,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "info_border",
+      "background": "info_bg",
+      "ratio": 4.34621779346013,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "primary_hover_bg",
+      "ratio": 7.3535582844545475,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "nav_border",
+      "background": "primary_hover_bg",
+      "ratio": 3.0352274109612707,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "hero_border",
+      "background": "primary_hover_bg",
+      "ratio": 3.0352274109612707,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "card_border",
+      "background": "primary_hover_bg",
+      "ratio": 3.0352274109612707,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "input_border",
+      "background": "primary_hover_bg",
+      "ratio": 3.0352274109612707,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "dialog_border",
+      "background": "primary_hover_bg",
+      "ratio": 3.0352274109612707,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "table_border",
+      "background": "primary_hover_bg",
+      "ratio": 3.0352274109612707,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "footer_border",
+      "background": "primary_hover_bg",
+      "ratio": 3.0352274109612707,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_rest_border",
+      "background": "primary_hover_bg",
+      "ratio": 7.3535582844545475,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_hover_border",
+      "background": "primary_hover_bg",
+      "ratio": 7.3535582844545475,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_pressed_border",
+      "background": "primary_hover_bg",
+      "ratio": 7.3535582844545475,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_disabled_border",
+      "background": "primary_hover_bg",
+      "ratio": 7.3535582844545475,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_rest_border",
+      "background": "primary_hover_bg",
+      "ratio": 3.0418935317198956,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_hover_border",
+      "background": "primary_hover_bg",
+      "ratio": 3.0418935317198956,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_pressed_border",
+      "background": "primary_hover_bg",
+      "ratio": 3.0418935317198956,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_disabled_border",
+      "background": "primary_hover_bg",
+      "ratio": 3.0418935317198956,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "success_border",
+      "background": "primary_hover_bg",
+      "ratio": 3.0403428784098554,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "warning_border",
+      "background": "primary_hover_bg",
+      "ratio": 8.75814511452163,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "error_border",
+      "background": "primary_hover_bg",
+      "ratio": 3.0418935317198956,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "info_border",
+      "background": "primary_hover_bg",
+      "ratio": 3.086840299486909,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "primary_hover_bg",
+      "ratio": 7.3535582844545475,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "primary_hover_bg",
+      "ratio": 4.9097101300052435,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "primary_hover_bg",
+      "ratio": 7.3535582844545475,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "background",
+      "ratio": 10.688478967556174,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "panel",
+      "ratio": 9.844080685141176,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "elevated",
+      "ratio": 8.76137108775033,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "nav_bg",
+      "ratio": 10.823258003678935,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "hero_bg",
+      "ratio": 9.969439804113186,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "card_bg",
+      "ratio": 9.439214602929429,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "input_bg",
+      "ratio": 11.136601300975261,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "dialog_bg",
+      "ratio": 8.347674483055695,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "table_bg",
+      "ratio": 10.376220156520347,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "footer_bg",
+      "ratio": 11.421949251211503,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "primary_rest_bg",
+      "ratio": 8.758324213257017,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "primary_hover_bg",
+      "ratio": 7.3535582844545475,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "primary_pressed_bg",
+      "ratio": 10.031923505748482,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "primary_disabled_bg",
+      "ratio": 10.46993533396451,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "secondary_rest_bg",
+      "ratio": 8.875999053508993,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "secondary_hover_bg",
+      "ratio": 7.523594845198374,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "secondary_pressed_bg",
+      "ratio": 10.129506746114432,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "secondary_disabled_bg",
+      "ratio": 10.54652002126778,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "success_bg",
+      "ratio": 10.326794028127347,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "warning_bg",
+      "ratio": 10.425312589476734,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "error_bg",
+      "ratio": 10.540335165029274,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "info_bg",
+      "ratio": 10.353682976879265,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "background",
+      "ratio": 10.688478967556174,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "panel",
+      "ratio": 9.844080685141176,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "elevated",
+      "ratio": 8.76137108775033,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "nav_bg",
+      "ratio": 10.823258003678935,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "hero_bg",
+      "ratio": 9.969439804113186,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "card_bg",
+      "ratio": 9.439214602929429,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "input_bg",
+      "ratio": 11.136601300975261,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "dialog_bg",
+      "ratio": 8.347674483055695,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "table_bg",
+      "ratio": 10.376220156520347,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "footer_bg",
+      "ratio": 11.421949251211503,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "primary_rest_bg",
+      "ratio": 8.758324213257017,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "primary_hover_bg",
+      "ratio": 7.3535582844545475,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "primary_pressed_bg",
+      "ratio": 10.031923505748482,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "primary_disabled_bg",
+      "ratio": 10.46993533396451,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "secondary_rest_bg",
+      "ratio": 8.875999053508993,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "secondary_hover_bg",
+      "ratio": 7.523594845198374,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "secondary_pressed_bg",
+      "ratio": 10.129506746114432,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "secondary_disabled_bg",
+      "ratio": 10.54652002126778,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "success_bg",
+      "ratio": 10.326794028127347,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "warning_bg",
+      "ratio": 10.425312589476734,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "error_bg",
+      "ratio": 10.540335165029274,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_hover",
+      "background": "info_bg",
+      "ratio": 10.353682976879265,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "background",
+      "ratio": 7.1363184231905565,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "panel",
+      "ratio": 6.572543630013752,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "elevated",
+      "ratio": 5.849656821677529,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "nav_bg",
+      "ratio": 7.226305606723617,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "hero_bg",
+      "ratio": 6.656241468869062,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "card_bg",
+      "ratio": 6.3022289023352185,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "input_bg",
+      "ratio": 7.435513816055044,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "dialog_bg",
+      "ratio": 5.5734462672427,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "table_bg",
+      "ratio": 6.927834286882428,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "footer_bg",
+      "ratio": 7.626030524790837,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "primary_rest_bg",
+      "ratio": 5.8476225316119566,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "primary_hover_bg",
+      "ratio": 4.9097101300052435,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "primary_pressed_bg",
+      "ratio": 6.697959620954369,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "primary_disabled_bg",
+      "ratio": 6.990404587984893,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "secondary_rest_bg",
+      "ratio": 5.926189850028844,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "secondary_hover_bg",
+      "ratio": 5.023237512594982,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "secondary_pressed_bg",
+      "ratio": 6.763112490519062,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "secondary_disabled_bg",
+      "ratio": 7.041537468219355,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "success_bg",
+      "ratio": 6.894834213466127,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "warning_bg",
+      "ratio": 6.960611563687606,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "error_bg",
+      "ratio": 7.037408059006537,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "link_visited",
+      "background": "info_bg",
+      "ratio": 6.912787011141174,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "background",
+      "ratio": 10.688478967556174,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "panel",
+      "ratio": 9.844080685141176,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "elevated",
+      "ratio": 8.76137108775033,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "nav_bg",
+      "ratio": 10.823258003678935,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "hero_bg",
+      "ratio": 9.969439804113186,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "card_bg",
+      "ratio": 9.439214602929429,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "input_bg",
+      "ratio": 11.136601300975261,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "dialog_bg",
+      "ratio": 8.347674483055695,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "table_bg",
+      "ratio": 10.376220156520347,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "footer_bg",
+      "ratio": 11.421949251211503,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "primary_rest_bg",
+      "ratio": 8.758324213257017,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "primary_hover_bg",
+      "ratio": 7.3535582844545475,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "primary_pressed_bg",
+      "ratio": 10.031923505748482,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "primary_disabled_bg",
+      "ratio": 10.46993533396451,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "secondary_rest_bg",
+      "ratio": 8.875999053508993,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "secondary_hover_bg",
+      "ratio": 7.523594845198374,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "secondary_pressed_bg",
+      "ratio": 10.129506746114432,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "secondary_disabled_bg",
+      "ratio": 10.54652002126778,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "success_bg",
+      "ratio": 10.326794028127347,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "warning_bg",
+      "ratio": 10.425312589476734,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "error_bg",
+      "ratio": 10.540335165029274,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "info_bg",
+      "ratio": 10.353682976879265,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "nav_border",
+      "background": "background",
+      "ratio": 4.411736888302356,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "nav_border",
+      "background": "panel",
+      "ratio": 4.063206188821442,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "nav_border",
+      "background": "elevated",
+      "ratio": 3.6163109959107222,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "hero_border",
+      "background": "background",
+      "ratio": 4.411736888302356,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "hero_border",
+      "background": "panel",
+      "ratio": 4.063206188821442,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "hero_border",
+      "background": "elevated",
+      "ratio": 3.6163109959107222,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "card_border",
+      "background": "background",
+      "ratio": 4.411736888302356,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "card_border",
+      "background": "panel",
+      "ratio": 4.063206188821442,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "card_border",
+      "background": "elevated",
+      "ratio": 3.6163109959107222,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "input_border",
+      "background": "background",
+      "ratio": 4.411736888302356,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "input_border",
+      "background": "panel",
+      "ratio": 4.063206188821442,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "input_border",
+      "background": "elevated",
+      "ratio": 3.6163109959107222,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "dialog_border",
+      "background": "background",
+      "ratio": 4.411736888302356,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "dialog_border",
+      "background": "panel",
+      "ratio": 4.063206188821442,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "dialog_border",
+      "background": "elevated",
+      "ratio": 3.6163109959107222,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "table_border",
+      "background": "background",
+      "ratio": 4.411736888302356,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "table_border",
+      "background": "panel",
+      "ratio": 4.063206188821442,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "table_border",
+      "background": "elevated",
+      "ratio": 3.6163109959107222,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "footer_border",
+      "background": "background",
+      "ratio": 4.411736888302356,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "footer_border",
+      "background": "panel",
+      "ratio": 4.063206188821442,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "footer_border",
+      "background": "elevated",
+      "ratio": 3.6163109959107222,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_rest_border",
+      "background": "background",
+      "ratio": 10.688478967556174,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_rest_border",
+      "background": "panel",
+      "ratio": 9.844080685141176,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_rest_border",
+      "background": "elevated",
+      "ratio": 8.76137108775033,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_hover_border",
+      "background": "background",
+      "ratio": 10.688478967556174,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_hover_border",
+      "background": "panel",
+      "ratio": 9.844080685141176,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_hover_border",
+      "background": "elevated",
+      "ratio": 8.76137108775033,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_pressed_border",
+      "background": "background",
+      "ratio": 10.688478967556174,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_pressed_border",
+      "background": "panel",
+      "ratio": 9.844080685141176,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_pressed_border",
+      "background": "elevated",
+      "ratio": 8.76137108775033,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_disabled_border",
+      "background": "background",
+      "ratio": 10.688478967556174,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_disabled_border",
+      "background": "panel",
+      "ratio": 9.844080685141176,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "primary_disabled_border",
+      "background": "elevated",
+      "ratio": 8.76137108775033,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_rest_border",
+      "background": "background",
+      "ratio": 4.421426169160356,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_rest_border",
+      "background": "panel",
+      "ratio": 4.072130008837056,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_rest_border",
+      "background": "elevated",
+      "ratio": 3.6242533219823785,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_hover_border",
+      "background": "background",
+      "ratio": 4.421426169160356,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_hover_border",
+      "background": "panel",
+      "ratio": 4.072130008837056,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_hover_border",
+      "background": "elevated",
+      "ratio": 3.6242533219823785,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_pressed_border",
+      "background": "background",
+      "ratio": 4.421426169160356,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_pressed_border",
+      "background": "panel",
+      "ratio": 4.072130008837056,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_pressed_border",
+      "background": "elevated",
+      "ratio": 3.6242533219823785,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_disabled_border",
+      "background": "background",
+      "ratio": 4.421426169160356,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_disabled_border",
+      "background": "panel",
+      "ratio": 4.072130008837056,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "secondary_disabled_border",
+      "background": "elevated",
+      "ratio": 3.6242533219823785,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "success_border",
+      "background": "background",
+      "ratio": 4.419172277282546,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "success_border",
+      "background": "panel",
+      "ratio": 4.070054176198184,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "success_border",
+      "background": "elevated",
+      "ratio": 3.6224058015640757,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "warning_border",
+      "background": "background",
+      "ratio": 12.730061587906887,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "warning_border",
+      "background": "panel",
+      "ratio": 11.724376665618696,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "warning_border",
+      "background": "elevated",
+      "ratio": 10.434861113551824,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "error_border",
+      "background": "background",
+      "ratio": 4.421426169160356,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "error_border",
+      "background": "panel",
+      "ratio": 4.072130008837056,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "error_border",
+      "background": "elevated",
+      "ratio": 3.6242533219823785,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "info_border",
+      "background": "background",
+      "ratio": 4.486756797320732,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "info_border",
+      "background": "panel",
+      "ratio": 4.132299465761079,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "info_border",
+      "background": "elevated",
+      "ratio": 3.6778049899462024,
+      "required": 3,
+      "pass": true
+    },
+    {
+      "foreground": "foreground",
+      "background": "panel",
+      "ratio": 16.945994340594446,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "muted",
+      "background": "panel",
+      "ratio": 5.535738778238181,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "panel",
+      "ratio": 9.844080685141176,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "keyword",
+      "background": "panel",
+      "ratio": 6.519562456540841,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "string",
+      "background": "panel",
+      "ratio": 5.105847545811908,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "number",
+      "background": "panel",
+      "ratio": 15.410050021479863,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "function",
+      "background": "panel",
+      "ratio": 5.1917086382022575,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "type",
+      "background": "panel",
+      "ratio": 5.645110259465661,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "operator",
+      "background": "panel",
+      "ratio": 9.844080685141176,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "constant",
+      "background": "panel",
+      "ratio": 6.718833149931186,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "comment",
+      "background": "panel",
+      "ratio": 5.535738778238181,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "foreground",
+      "background": "elevated",
+      "ratio": 15.08217472180701,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "muted",
+      "background": "elevated",
+      "ratio": 4.926885834469242,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primary",
+      "background": "elevated",
+      "ratio": 8.76137108775033,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "keyword",
+      "background": "elevated",
+      "ratio": 5.802502827687892,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "string",
+      "background": "elevated",
+      "ratio": 4.544276555337467,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "number",
+      "background": "elevated",
+      "ratio": 13.715162546643,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "function",
+      "background": "elevated",
+      "ratio": 4.620694142361812,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "type",
+      "background": "elevated",
+      "ratio": 5.024228000192981,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "operator",
+      "background": "elevated",
+      "ratio": 8.76137108775033,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "constant",
+      "background": "elevated",
+      "ratio": 5.979856564166443,
+      "required": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "comment",
+      "background": "elevated",
+      "ratio": 4.926885834469242,
+      "required": 4.5,
+      "pass": true
+    }
+  ],
+  "omitted_canonical": [
+    "color_01",
+    "color_02",
+    "color_03",
+    "color_05",
+    "color_06",
+    "color_07",
+    "color_09",
+    "color_11",
+    "color_12",
+    "color_13",
+    "color_15",
+    "color_17",
+    "color_18",
+    "color_22",
+    "color_23",
+    "color_24",
+    "color_27",
+    "color_28",
+    "color_29",
+    "color_30"
+  ],
+  "aliases": [
+    [
+      "foreground",
+      "selection_text",
+      "nav_text",
+      "hero_text",
+      "card_text",
+      "input_text",
+      "dialog_text",
+      "table_text",
+      "footer_text",
+      "primary_rest_text",
+      "primary_hover_text",
+      "primary_pressed_text",
+      "primary_disabled_text",
+      "secondary_rest_text",
+      "secondary_hover_text",
+      "secondary_pressed_text",
+      "secondary_disabled_text"
+    ],
+    [
+      "muted",
+      "comment"
+    ],
+    [
+      "primary",
+      "operator",
+      "primary_rest_border",
+      "primary_hover_border",
+      "primary_pressed_border",
+      "primary_disabled_border",
+      "link_hover",
+      "focus"
+    ],
+    [
+      "secondary",
+      "error",
+      "string"
+    ],
+    [
+      "border",
+      "footer_muted"
+    ],
+    [
+      "warning",
+      "warning_text",
+      "warning_border"
+    ],
+    [
+      "info",
+      "type"
+    ],
+    [
+      "nav_border",
+      "hero_border",
+      "card_border",
+      "input_muted",
+      "input_border",
+      "dialog_border",
+      "table_border",
+      "footer_border"
+    ],
+    [
+      "secondary_rest_border",
+      "secondary_hover_border",
+      "secondary_pressed_border",
+      "secondary_disabled_border",
+      "error_border"
+    ]
+  ],
+  "contrast_failures": 0,
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "wren-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "examples": [
+    "apt-wren-v1-website-landing.html",
+    "apt-wren-v1-website-components.html"
+  ],
+  "acceptance_limits": "Scoped .apt-site CSS custom properties and opt-in .apt-* components; opaque dark surfaces. Preview interactions are illustrative. Existing framework integration, screen-reader review, CVD/category separation and production acceptance require separate review. Status labels remain necessary when source hues alias.",
+  "palette_artifacts": {
+    "palette": "apt-wren-v1-website-palette.toml",
+    "swatch": "apt-wren-v1-website-swatch.png"
+  },
+  "artifact_paths": {
+    "theme.css": "apt-wren-v1-website.css",
+    "landing.html": "apt-wren-v1-website-landing.html",
+    "components.html": "apt-wren-v1-website-components.html",
+    "examples.html": "apt-wren-v1-website-examples.html",
+    "tokens.json": "apt-wren-v1-website-tokens.json",
+    "README.md": "apt-wren-v1-website-readme.md",
+    "palette.toml": "apt-wren-v1-website-palette.toml",
+    "swatch.png": "apt-wren-v1-website-swatch.png",
+    "validation.json": "apt-wren-v1-website-validation.json"
+  }
+}

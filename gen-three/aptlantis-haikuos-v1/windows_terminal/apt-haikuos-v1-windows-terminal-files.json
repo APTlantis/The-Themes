@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "windows_terminal",
+  "theme": "Aptlantis-HaikuOS-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "haikuos-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-haikuos-v1-windows-terminal",
+  "files": [
+    {
+      "file": "apt-haikuos-v1-windows-terminal-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "ff684ed7020c4f5e91c97f07318c444703caff7b698884be358c83bebaa28740"
+    },
+    {
+      "file": "apt-haikuos-v1-windows-terminal-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "95c63eb6ab7ca26a075098ab706a9dbf6b4b3524068c2bfed1c9791aedc919fd"
+    },
+    {
+      "file": "apt-haikuos-v1-windows-terminal-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "e9f39d4c8f8d400ec5b4255eea721a0c8bd27712eba2816d97da81bdf26fee04"
+    },
+    {
+      "file": "apt-haikuos-v1-windows-terminal-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "b50e62f8320c89cac8cdf7bc776919510ae09df02b01d96b340408974242a4f7"
+    },
+    {
+      "file": "apt-haikuos-v1-windows-terminal.json",
+      "role": "primary",
+      "logical_name": "windows-terminal.json",
+      "fixed_name_reason": null,
+      "sha256": "cccfc56b269c6053abeba02c5b54bbf08a4b49a00a2b8e4f6bff6d8dd7d8d3ea"
+    }
+  ]
+}

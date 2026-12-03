@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-PHP-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "php-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-php-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-php-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-php-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "fff8da7582aacfde3fd633250451fcccc9fa6c67f4ae3aab865b0d24792f8ef9"
+    },
+    {
+      "file": "apt-php-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "2047cc8ebe985351669735bb68114e7e179cee5757eb4670dc9f1a87d45ecd43"
+    },
+    {
+      "file": "apt-php-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "1e331d731056538b8ad242465ca8bedfd541df68fdeec77cc431cb04ef40117d"
+    },
+    {
+      "file": "apt-php-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "0a9aa600b200d243c94c7d794e6fbc70e8909bb93b742ad76c8c1a7fbbd7c9d9"
+    },
+    {
+      "file": "apt-php-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "c678f81bed08ed7cc5c840a9bb026c154e21ac8bb3e4a0b273461a7a64d3eb88"
+    }
+  ]
+}

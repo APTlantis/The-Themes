@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-NixOS-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "nixos-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-nixos-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-nixos-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-nixos-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "9552fdfe6f51976c652fd03b36bb5b646f9d003a199e3056ae27a5655c6d6eff"
+    },
+    {
+      "file": "apt-nixos-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "dde5081a695b2960f352ccc98ff3ba76fe64f32a8d7f157641a6a8ca89114e68"
+    },
+    {
+      "file": "apt-nixos-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "5dba1008ac00b4e4569f18452f2fbacd0da610df1c12ac4a84772ea9445442f9"
+    },
+    {
+      "file": "apt-nixos-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "e3b5ef8dc75817a7a1f0e092090c9b8a9b849f5b060a35cf112223108c332a5d"
+    },
+    {
+      "file": "apt-nixos-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "10ac4d758fe032f700066f37b498547fc708091202cdeda76dbf9fff760606fa"
+    }
+  ]
+}

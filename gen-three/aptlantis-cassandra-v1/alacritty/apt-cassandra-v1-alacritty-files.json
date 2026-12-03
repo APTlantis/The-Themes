@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-Cassandra-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "cassandra-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-cassandra-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-cassandra-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-cassandra-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "c4fc0be1df5fbf4b99f08b2b95f8e1742ae2b306c487e1e1c93c61573f672699"
+    },
+    {
+      "file": "apt-cassandra-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "101831334a1cb00ab5312b165d71b57dbad4291d5afe08a33168dd3d360b42ab"
+    },
+    {
+      "file": "apt-cassandra-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "c1b155396d275fd5590660d52147b68e4619fccfa2a18fdae41fdf62b2c82087"
+    },
+    {
+      "file": "apt-cassandra-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "29351e03c22e3777d04c9d2d24aa56677e762099b8a7e512b7e3f1b6d2e27ad3"
+    },
+    {
+      "file": "apt-cassandra-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "7b1bd69e34c844c6877d274a95026a6f17da69c8068344d3df72b4e0f811ecad"
+    }
+  ]
+}

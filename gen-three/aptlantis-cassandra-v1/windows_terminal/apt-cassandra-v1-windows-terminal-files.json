@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "windows_terminal",
+  "theme": "Aptlantis-Cassandra-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "cassandra-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-cassandra-v1-windows-terminal",
+  "files": [
+    {
+      "file": "apt-cassandra-v1-windows-terminal-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "4e9bec99212a0a52c8c187a0951c843758e6a9562efda18fa34656dd3614d500"
+    },
+    {
+      "file": "apt-cassandra-v1-windows-terminal-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "c73d3fcbdc9fcc9f8ef9b03cc6ec390df4e3c194a911d63750bf4b3bed4b9307"
+    },
+    {
+      "file": "apt-cassandra-v1-windows-terminal-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "e28c9f7469ff2017e4732be7f1503e246af65af6fbe45540330e6859f5232440"
+    },
+    {
+      "file": "apt-cassandra-v1-windows-terminal-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "7b1bd69e34c844c6877d274a95026a6f17da69c8068344d3df72b4e0f811ecad"
+    },
+    {
+      "file": "apt-cassandra-v1-windows-terminal.json",
+      "role": "primary",
+      "logical_name": "windows-terminal.json",
+      "fixed_name_reason": null,
+      "sha256": "4605dc859f538f2127b7488bf903639ecc97f59bab0885ae96ba9896e5b3f924"
+    }
+  ]
+}

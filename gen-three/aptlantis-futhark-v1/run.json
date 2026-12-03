@@ -1,0 +1,65 @@
+{
+  "schema": "aptlantis.theme-run.v1",
+  "name": "Aptlantis-Futhark-v1",
+  "variant": "dark",
+  "source_sha256": "996a6489edc3485cf6c2e5cc8e97d1934a14e459c0ce1c7d70d9f28de56fdafd",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "futhark-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "artifact_manifests": {
+    "windows_terminal": "windows_terminal/apt-futhark-v1-windows-terminal-files.json",
+    "siyuan": "siyuan/apt-futhark-v1-siyuan-files.json",
+    "typora": "typora/apt-futhark-v1-typora-files.json",
+    "powerpoint": "powerpoint/apt-futhark-v1-powerpoint-files.json",
+    "alacritty": "alacritty/apt-futhark-v1-alacritty-files.json",
+    "notepad_plus_plus": "notepad_plus_plus/apt-futhark-v1-notepad-plus-plus-files.json",
+    "sublime_text": "sublime_text/apt-futhark-v1-sublime-text-files.json",
+    "svg": "svg/apt-futhark-v1-svg-files.json",
+    "syntax_highlighting": "syntax_highlighting/apt-futhark-v1-syntax-highlighting-files.json",
+    "data_visualization": "data_visualization/apt-futhark-v1-data-visualization-files.json",
+    "website": "website/apt-futhark-v1-website-files.json",
+    "kmindz": "kmindz/apt-futhark-v1-kmindz-files.json",
+    "markdown": "markdown/apt-futhark-v1-markdown-files.json",
+    "codemirror5": "codemirror5/apt-futhark-v1-codemirror5-files.json",
+    "codemirror6": "codemirror6/apt-futhark-v1-codemirror6-files.json",
+    "mermaid": "mermaid/apt-futhark-v1-mermaid-files.json"
+  },
+  "targets": [
+    "windows_terminal",
+    "siyuan",
+    "typora",
+    "powerpoint",
+    "alacritty",
+    "notepad_plus_plus",
+    "sublime_text",
+    "svg",
+    "syntax_highlighting",
+    "data_visualization",
+    "website",
+    "kmindz",
+    "markdown",
+    "codemirror5",
+    "codemirror6",
+    "mermaid"
+  ],
+  "contrast_failures": 0,
+  "semantic_findings": [
+    {
+      "role": "magenta",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_16",
+      "hue_distance": 79.36907775452255,
+      "message": "Closest image hue used; no new hue introduced"
+    }
+  ],
+  "native_application_acceptance": "pending",
+  "installation": "not performed"
+}

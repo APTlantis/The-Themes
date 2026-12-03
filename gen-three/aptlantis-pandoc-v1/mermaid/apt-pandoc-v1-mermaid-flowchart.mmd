@@ -1,0 +1,53 @@
+---
+config:
+  theme: base
+  fontFamily: "system-ui, sans-serif"
+  themeVariables:
+    background: "#270D05"
+    primaryColor: "#2C1913"
+    primaryTextColor: "#FEFEFC"
+    primaryBorderColor: "#E86867"
+    secondaryColor: "#37231C"
+    secondaryTextColor: "#FEFEFC"
+    secondaryBorderColor: "#FCF6D6"
+    tertiaryColor: "#270D05"
+    tertiaryTextColor: "#FEFEFC"
+    tertiaryBorderColor: "#AE6F44"
+    textColor: "#FEFEFC"
+    lineColor: "#C6855A"
+    mainBkg: "#2C1913"
+    nodeBorder: "#E86867"
+    nodeTextColor: "#FEFEFC"
+    clusterBkg: "#270D05"
+    clusterBorder: "#AE6F44"
+    titleColor: "#FEFEFC"
+    edgeLabelBackground: "#270D05"
+    actorBkg: "#2C1913"
+    actorBorder: "#E86867"
+    actorTextColor: "#FEFEFC"
+    actorLineColor: "#C6855A"
+    signalColor: "#C6855A"
+    signalTextColor: "#FEFEFC"
+    labelBoxBkgColor: "#2C1913"
+    labelBoxBorderColor: "#AE6F44"
+    labelTextColor: "#FEFEFC"
+    loopTextColor: "#FEFEFC"
+    noteBkgColor: "#37231C"
+    noteBorderColor: "#FCF6D6"
+    noteTextColor: "#FEFEFC"
+    activationBkgColor: "#37231C"
+    activationBorderColor: "#FCF6D6"
+    sequenceNumberColor: "#270D05"
+    labelColor: "#FEFEFC"
+    altBackground: "#37231C"
+    classText: "#FEFEFC"
+    errorBkgColor: "#2C1913"
+    errorTextColor: "#FEFEFC"
+    darkMode: true
+    fontFamily: "system-ui, sans-serif"
+    fontSize: "16px"
+---
+flowchart LR
+    A[Input] --> B{Validate}
+    B -->|Valid| C[Export]
+    B -->|Invalid| D[Review]

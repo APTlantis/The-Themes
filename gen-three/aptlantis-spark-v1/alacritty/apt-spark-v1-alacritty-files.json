@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-Spark-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "spark-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-spark-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-spark-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-spark-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "04526e9504809ccaa135800e0b32ea28e66d63dd30d72a3aabf15ddfaa1f7bd1"
+    },
+    {
+      "file": "apt-spark-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "724c5a8b0295b19ef867a253683bf258ac1c11200e7dfd271773fa3e13181d81"
+    },
+    {
+      "file": "apt-spark-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "c23ad056d0fddf3349e54c48c2693bd3610396765dd6f26df1191a121b8714d2"
+    },
+    {
+      "file": "apt-spark-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "78608c133466ec9c49359e31e9179f292ef49c11d1708c456c65071ca146a19c"
+    },
+    {
+      "file": "apt-spark-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "40c50dccd47f63b4bcaf9a02bfcd718f05ef6b4b896708239e6ab53d7c03727c"
+    }
+  ]
+}

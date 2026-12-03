@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "windows_terminal",
+  "theme": "Aptlantis-SerenityOS-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "serenityos-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-serenityos-v1-windows-terminal",
+  "files": [
+    {
+      "file": "apt-serenityos-v1-windows-terminal-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "5a0661d398031e18da655438e901a6d6030553df3219548988ae7feedd4fc253"
+    },
+    {
+      "file": "apt-serenityos-v1-windows-terminal-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "93dec5d611e38f80e582d3f049aa892c74512f1b82d0f8665cd70229d66168ce"
+    },
+    {
+      "file": "apt-serenityos-v1-windows-terminal-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "335499c9102c51ec6d45d0627abad0991a6a13d8708c823f9c7fed864c92b236"
+    },
+    {
+      "file": "apt-serenityos-v1-windows-terminal-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "00649a60f3304bbb0062561d7a385100a2aefd95f3001f66de92eebcd4a31059"
+    },
+    {
+      "file": "apt-serenityos-v1-windows-terminal.json",
+      "role": "primary",
+      "logical_name": "windows-terminal.json",
+      "fixed_name_reason": null,
+      "sha256": "b5c82a1e65265175d76ed374055f105fd811c8526efea0c1d3ba49b2f8cd7230"
+    }
+  ]
+}

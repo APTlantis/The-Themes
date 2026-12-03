@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "windows_terminal",
+  "theme": "Aptlantis-PHP-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "php-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-php-v1-windows-terminal",
+  "files": [
+    {
+      "file": "apt-php-v1-windows-terminal-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "e98abbfeec064dfab721d128b668530b8c59d0f923e2ea78a094decf7616e620"
+    },
+    {
+      "file": "apt-php-v1-windows-terminal-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "299edd65787cc443bf733d84dcb73b354141a3bf23f976a8e226cce46288af4b"
+    },
+    {
+      "file": "apt-php-v1-windows-terminal-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "2c25cb3d1040f31a3b01c16c299fa15680a244d6f318180210900157bcffadc7"
+    },
+    {
+      "file": "apt-php-v1-windows-terminal-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "c678f81bed08ed7cc5c840a9bb026c154e21ac8bb3e4a0b273461a7a64d3eb88"
+    },
+    {
+      "file": "apt-php-v1-windows-terminal.json",
+      "role": "primary",
+      "logical_name": "windows-terminal.json",
+      "fixed_name_reason": null,
+      "sha256": "77766d38de9d8464f896fca122eb276d7b0f545fa2c220b2ce8663ca5a824281"
+    }
+  ]
+}

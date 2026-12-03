@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "windows_terminal",
+  "theme": "Aptlantis-Powershell-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "powershell-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-powershell-v1-windows-terminal",
+  "files": [
+    {
+      "file": "apt-powershell-v1-windows-terminal-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "4513d72e3f0809873f8bd850aa963640705408e44282d9d7d51d80886e48ec6c"
+    },
+    {
+      "file": "apt-powershell-v1-windows-terminal-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "c8c2c28b4ef350d91569b0ca3df84aee2c6df347e48a27a316210fbaea682da6"
+    },
+    {
+      "file": "apt-powershell-v1-windows-terminal-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "c1e52269af763e6289135537173b1fe667dc548ada2dda03d93b6821b3c24387"
+    },
+    {
+      "file": "apt-powershell-v1-windows-terminal-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "38cbe4d1aa30e1fcd78790975c34aada1572e53e2e6920a73394cf33cfdc106b"
+    },
+    {
+      "file": "apt-powershell-v1-windows-terminal.json",
+      "role": "primary",
+      "logical_name": "windows-terminal.json",
+      "fixed_name_reason": null,
+      "sha256": "fb6f8843df95f88e141252042169ee3670bdd6722c5f9acfc428cd3c13956a82"
+    }
+  ]
+}

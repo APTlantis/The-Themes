@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "windows_terminal",
+  "theme": "Aptlantis-Assembly-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "assembly-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-assembly-v1-windows-terminal",
+  "files": [
+    {
+      "file": "apt-assembly-v1-windows-terminal-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "29b808dad3c3c618b810179ee1203d7ebdc19b57a34f30e5b5ffcc3a5010bac5"
+    },
+    {
+      "file": "apt-assembly-v1-windows-terminal-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "586f611fb44a5a8bdca6f19a9ac3dd559272db84402e5b220755508cc5284167"
+    },
+    {
+      "file": "apt-assembly-v1-windows-terminal-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "b07b6377e8874d048f2ca577c9ea447be132dc65fd4df401dbcc73c05a2f87e2"
+    },
+    {
+      "file": "apt-assembly-v1-windows-terminal-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "778feaef1364c99f005fb3209ce5842c8624f86f82d1479eddb281359c8a8a07"
+    },
+    {
+      "file": "apt-assembly-v1-windows-terminal.json",
+      "role": "primary",
+      "logical_name": "windows-terminal.json",
+      "fixed_name_reason": null,
+      "sha256": "7bb6e4dffcffb37fb2608a52f732022ef3989098a916106272f7e3522b5d7be6"
+    }
+  ]
+}

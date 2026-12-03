@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-Fish-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "fish-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-fish-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-fish-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-fish-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "30fb606d56c0eafc9a82171b0263609ae5a6dcbc6edbb22d168dcb7afbcc4c8a"
+    },
+    {
+      "file": "apt-fish-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "62e433118c3771f3bb3ee13729faab6484c48bcf4cccf6ef01c333d0686105cf"
+    },
+    {
+      "file": "apt-fish-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "4687299dcd2c81442a6d0da52a5a8722d7848d4a7c6b62a7ecb47e4db57ad697"
+    },
+    {
+      "file": "apt-fish-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "f45adfe2bb0c18e247f08a6c93945ccf15cacb84e9b05fd119dca7fbe37fd3e0"
+    },
+    {
+      "file": "apt-fish-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "17b32f5cd04f6d6c11221a5d18fb52cd35e55b664707102c1fe1753193a0107e"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "windows_terminal",
+  "theme": "Aptlantis-NixOS-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "nixos-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-nixos-v1-windows-terminal",
+  "files": [
+    {
+      "file": "apt-nixos-v1-windows-terminal-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "168e5d77c66e21f17d2dcecff222d8faa6fd88bb3120a6637e54fe3830c06ae3"
+    },
+    {
+      "file": "apt-nixos-v1-windows-terminal-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "41a90a44cdf000f57c2bdc2efd3ab3b0937220c15a9ba0c56f51907c1c73d479"
+    },
+    {
+      "file": "apt-nixos-v1-windows-terminal-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "2ca7716f4e667054a388c5396c7b7cd698761837b8b05c7077a40917f0eb71d6"
+    },
+    {
+      "file": "apt-nixos-v1-windows-terminal-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "10ac4d758fe032f700066f37b498547fc708091202cdeda76dbf9fff760606fa"
+    },
+    {
+      "file": "apt-nixos-v1-windows-terminal.json",
+      "role": "primary",
+      "logical_name": "windows-terminal.json",
+      "fixed_name_reason": null,
+      "sha256": "de9eed8b3527233c643384b6186fac3783eaf03ceed65fdcca9d1da9dd9f4791"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "notepad_plus_plus",
+  "theme": "Aptlantis-NixOS-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "nixos-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-nixos-v1-notepad-plus-plus",
+  "files": [
+    {
+      "file": "apt-nixos-v1-notepad-plus-plus.xml",
+      "role": "primary",
+      "logical_name": "aptlantis-nixos-v1.xml",
+      "fixed_name_reason": null,
+      "sha256": "32659533f1e2d77949d17d4cd5ff1260aeaca4bb2efb45ecd6389f8acabca08a"
+    },
+    {
+      "file": "apt-nixos-v1-notepad-plus-plus-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "d548b86cd49e6cf0cfdd7b0d87f825cc6db5dfb65dffb7b5001c3a99a62071da"
+    },
+    {
+      "file": "apt-nixos-v1-notepad-plus-plus-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "521efe224403e07f9489b8858d42c0a12959edc13caabcab00b463524c9c24ae"
+    },
+    {
+      "file": "apt-nixos-v1-notepad-plus-plus-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "feb4227d221ff1ac196b1585a1e0357f7a8b1ebdb7eca59a34a872dbc1d24208"
+    },
+    {
+      "file": "apt-nixos-v1-notepad-plus-plus-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "baeafcca8525f507d45609c37683c3eb0eb6ff3a745529fd33a4d2973fe845c5"
+    }
+  ]
+}

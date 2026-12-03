@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "windows_terminal",
+  "theme": "Aptlantis-Fish-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "fish-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-fish-v1-windows-terminal",
+  "files": [
+    {
+      "file": "apt-fish-v1-windows-terminal-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "3d0cf1e735c8cfef8ab99e03a9be88481ca7af71374304078f1bfaa0e53ae898"
+    },
+    {
+      "file": "apt-fish-v1-windows-terminal-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "8254f1bcf880698976f2e64c5417939b6b2243fb4492270989b6bbc368aeca61"
+    },
+    {
+      "file": "apt-fish-v1-windows-terminal-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "45b4f0750a621c305a9ff4b386e26709d5ed8a1a806f7bb947347b7acdcfaf5c"
+    },
+    {
+      "file": "apt-fish-v1-windows-terminal-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "17b32f5cd04f6d6c11221a5d18fb52cd35e55b664707102c1fe1753193a0107e"
+    },
+    {
+      "file": "apt-fish-v1-windows-terminal.json",
+      "role": "primary",
+      "logical_name": "windows-terminal.json",
+      "fixed_name_reason": null,
+      "sha256": "354a263d92b67d9affa7bfe2bf5e03f938d3686b897da0fecd06046c880dd8cc"
+    }
+  ]
+}

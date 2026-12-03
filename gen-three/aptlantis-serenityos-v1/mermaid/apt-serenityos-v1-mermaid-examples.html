@@ -1,0 +1,277 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mermaid source review</title><style>body{font:16px/1.5 system-ui;max-width:1000px;margin:auto;padding:24px;background:#101820;color:#e8edf3}a{color:#a4ccdf}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>Aptlantis-SerenityOS-v1 / Mermaid source review</h1><p>Reference contract: Mermaid base theme, Classic appearance, JSON initialize/CLI config; frontmatter requires Mermaid 10.5+. Init directives are a legacy compatibility format. Generation writes source only and performs no Mermaid rendering. Flowchart, sequence, class, state and ER examples exercise a bounded subset; other properties and diagram families can use renderer-derived colors. GitHub/GitLab/Obsidian use host-managed versions and may filter configuration. Notion and Confluence/plugin support is partial and requires testing in the host. No CSS injection, downloaded fonts, Neo or hand-drawn appearance is requested. Native application import/rendering and visual acceptance remain pending.</p><p><a download href="apt-serenityos-v1-mermaid.json">Download Mermaid JSON config</a></p><section><h2>flowchart</h2><a download href="apt-serenityos-v1-mermaid-flowchart.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#03090D&quot;
+    primaryColor: &quot;#0D1316&quot;
+    primaryTextColor: &quot;#FEFEFA&quot;
+    primaryBorderColor: &quot;#DE6953&quot;
+    secondaryColor: &quot;#1A2024&quot;
+    secondaryTextColor: &quot;#FEFEFA&quot;
+    secondaryBorderColor: &quot;#A4826D&quot;
+    tertiaryColor: &quot;#03090D&quot;
+    tertiaryTextColor: &quot;#FEFEFA&quot;
+    tertiaryBorderColor: &quot;#8E6E59&quot;
+    textColor: &quot;#FEFEFA&quot;
+    lineColor: &quot;#A0806A&quot;
+    mainBkg: &quot;#0D1316&quot;
+    nodeBorder: &quot;#DE6953&quot;
+    nodeTextColor: &quot;#FEFEFA&quot;
+    clusterBkg: &quot;#03090D&quot;
+    clusterBorder: &quot;#8E6E59&quot;
+    titleColor: &quot;#FEFEFA&quot;
+    edgeLabelBackground: &quot;#03090D&quot;
+    actorBkg: &quot;#0D1316&quot;
+    actorBorder: &quot;#DE6953&quot;
+    actorTextColor: &quot;#FEFEFA&quot;
+    actorLineColor: &quot;#A0806A&quot;
+    signalColor: &quot;#A0806A&quot;
+    signalTextColor: &quot;#FEFEFA&quot;
+    labelBoxBkgColor: &quot;#0D1316&quot;
+    labelBoxBorderColor: &quot;#8E6E59&quot;
+    labelTextColor: &quot;#FEFEFA&quot;
+    loopTextColor: &quot;#FEFEFA&quot;
+    noteBkgColor: &quot;#1A2024&quot;
+    noteBorderColor: &quot;#A4826D&quot;
+    noteTextColor: &quot;#FEFEFA&quot;
+    activationBkgColor: &quot;#1A2024&quot;
+    activationBorderColor: &quot;#A4826D&quot;
+    sequenceNumberColor: &quot;#03090D&quot;
+    labelColor: &quot;#FEFEFA&quot;
+    altBackground: &quot;#1A2024&quot;
+    classText: &quot;#FEFEFA&quot;
+    errorBkgColor: &quot;#0D1316&quot;
+    errorTextColor: &quot;#FEFEFA&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+flowchart LR
+    A[Input] --&gt; B{Validate}
+    B --&gt;|Valid| C[Export]
+    B --&gt;|Invalid| D[Review]
+</pre></section><section><h2>sequence</h2><a download href="apt-serenityos-v1-mermaid-sequence.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#03090D&quot;
+    primaryColor: &quot;#0D1316&quot;
+    primaryTextColor: &quot;#FEFEFA&quot;
+    primaryBorderColor: &quot;#DE6953&quot;
+    secondaryColor: &quot;#1A2024&quot;
+    secondaryTextColor: &quot;#FEFEFA&quot;
+    secondaryBorderColor: &quot;#A4826D&quot;
+    tertiaryColor: &quot;#03090D&quot;
+    tertiaryTextColor: &quot;#FEFEFA&quot;
+    tertiaryBorderColor: &quot;#8E6E59&quot;
+    textColor: &quot;#FEFEFA&quot;
+    lineColor: &quot;#A0806A&quot;
+    mainBkg: &quot;#0D1316&quot;
+    nodeBorder: &quot;#DE6953&quot;
+    nodeTextColor: &quot;#FEFEFA&quot;
+    clusterBkg: &quot;#03090D&quot;
+    clusterBorder: &quot;#8E6E59&quot;
+    titleColor: &quot;#FEFEFA&quot;
+    edgeLabelBackground: &quot;#03090D&quot;
+    actorBkg: &quot;#0D1316&quot;
+    actorBorder: &quot;#DE6953&quot;
+    actorTextColor: &quot;#FEFEFA&quot;
+    actorLineColor: &quot;#A0806A&quot;
+    signalColor: &quot;#A0806A&quot;
+    signalTextColor: &quot;#FEFEFA&quot;
+    labelBoxBkgColor: &quot;#0D1316&quot;
+    labelBoxBorderColor: &quot;#8E6E59&quot;
+    labelTextColor: &quot;#FEFEFA&quot;
+    loopTextColor: &quot;#FEFEFA&quot;
+    noteBkgColor: &quot;#1A2024&quot;
+    noteBorderColor: &quot;#A4826D&quot;
+    noteTextColor: &quot;#FEFEFA&quot;
+    activationBkgColor: &quot;#1A2024&quot;
+    activationBorderColor: &quot;#A4826D&quot;
+    sequenceNumberColor: &quot;#03090D&quot;
+    labelColor: &quot;#FEFEFA&quot;
+    altBackground: &quot;#1A2024&quot;
+    classText: &quot;#FEFEFA&quot;
+    errorBkgColor: &quot;#0D1316&quot;
+    errorTextColor: &quot;#FEFEFA&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+sequenceDiagram
+    participant User
+    participant Pipeline
+    User-&gt;&gt;Pipeline: Import palette
+    Note over Pipeline: Preserve canonical colors
+    Pipeline--&gt;&gt;User: Theme files
+</pre></section><section><h2>class</h2><a download href="apt-serenityos-v1-mermaid-class.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#03090D&quot;
+    primaryColor: &quot;#0D1316&quot;
+    primaryTextColor: &quot;#FEFEFA&quot;
+    primaryBorderColor: &quot;#DE6953&quot;
+    secondaryColor: &quot;#1A2024&quot;
+    secondaryTextColor: &quot;#FEFEFA&quot;
+    secondaryBorderColor: &quot;#A4826D&quot;
+    tertiaryColor: &quot;#03090D&quot;
+    tertiaryTextColor: &quot;#FEFEFA&quot;
+    tertiaryBorderColor: &quot;#8E6E59&quot;
+    textColor: &quot;#FEFEFA&quot;
+    lineColor: &quot;#A0806A&quot;
+    mainBkg: &quot;#0D1316&quot;
+    nodeBorder: &quot;#DE6953&quot;
+    nodeTextColor: &quot;#FEFEFA&quot;
+    clusterBkg: &quot;#03090D&quot;
+    clusterBorder: &quot;#8E6E59&quot;
+    titleColor: &quot;#FEFEFA&quot;
+    edgeLabelBackground: &quot;#03090D&quot;
+    actorBkg: &quot;#0D1316&quot;
+    actorBorder: &quot;#DE6953&quot;
+    actorTextColor: &quot;#FEFEFA&quot;
+    actorLineColor: &quot;#A0806A&quot;
+    signalColor: &quot;#A0806A&quot;
+    signalTextColor: &quot;#FEFEFA&quot;
+    labelBoxBkgColor: &quot;#0D1316&quot;
+    labelBoxBorderColor: &quot;#8E6E59&quot;
+    labelTextColor: &quot;#FEFEFA&quot;
+    loopTextColor: &quot;#FEFEFA&quot;
+    noteBkgColor: &quot;#1A2024&quot;
+    noteBorderColor: &quot;#A4826D&quot;
+    noteTextColor: &quot;#FEFEFA&quot;
+    activationBkgColor: &quot;#1A2024&quot;
+    activationBorderColor: &quot;#A4826D&quot;
+    sequenceNumberColor: &quot;#03090D&quot;
+    labelColor: &quot;#FEFEFA&quot;
+    altBackground: &quot;#1A2024&quot;
+    classText: &quot;#FEFEFA&quot;
+    errorBkgColor: &quot;#0D1316&quot;
+    errorTextColor: &quot;#FEFEFA&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+classDiagram
+    class Palette {
+        +colors
+    }
+    class Theme {
+        +tokens
+    }
+    Palette --&gt; Theme : adapts
+</pre></section><section><h2>state</h2><a download href="apt-serenityos-v1-mermaid-state.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#03090D&quot;
+    primaryColor: &quot;#0D1316&quot;
+    primaryTextColor: &quot;#FEFEFA&quot;
+    primaryBorderColor: &quot;#DE6953&quot;
+    secondaryColor: &quot;#1A2024&quot;
+    secondaryTextColor: &quot;#FEFEFA&quot;
+    secondaryBorderColor: &quot;#A4826D&quot;
+    tertiaryColor: &quot;#03090D&quot;
+    tertiaryTextColor: &quot;#FEFEFA&quot;
+    tertiaryBorderColor: &quot;#8E6E59&quot;
+    textColor: &quot;#FEFEFA&quot;
+    lineColor: &quot;#A0806A&quot;
+    mainBkg: &quot;#0D1316&quot;
+    nodeBorder: &quot;#DE6953&quot;
+    nodeTextColor: &quot;#FEFEFA&quot;
+    clusterBkg: &quot;#03090D&quot;
+    clusterBorder: &quot;#8E6E59&quot;
+    titleColor: &quot;#FEFEFA&quot;
+    edgeLabelBackground: &quot;#03090D&quot;
+    actorBkg: &quot;#0D1316&quot;
+    actorBorder: &quot;#DE6953&quot;
+    actorTextColor: &quot;#FEFEFA&quot;
+    actorLineColor: &quot;#A0806A&quot;
+    signalColor: &quot;#A0806A&quot;
+    signalTextColor: &quot;#FEFEFA&quot;
+    labelBoxBkgColor: &quot;#0D1316&quot;
+    labelBoxBorderColor: &quot;#8E6E59&quot;
+    labelTextColor: &quot;#FEFEFA&quot;
+    loopTextColor: &quot;#FEFEFA&quot;
+    noteBkgColor: &quot;#1A2024&quot;
+    noteBorderColor: &quot;#A4826D&quot;
+    noteTextColor: &quot;#FEFEFA&quot;
+    activationBkgColor: &quot;#1A2024&quot;
+    activationBorderColor: &quot;#A4826D&quot;
+    sequenceNumberColor: &quot;#03090D&quot;
+    labelColor: &quot;#FEFEFA&quot;
+    altBackground: &quot;#1A2024&quot;
+    classText: &quot;#FEFEFA&quot;
+    errorBkgColor: &quot;#0D1316&quot;
+    errorTextColor: &quot;#FEFEFA&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+stateDiagram-v2
+    [*] --&gt; Draft
+    Draft --&gt; Validated : check
+    Validated --&gt; Exported : export
+    Exported --&gt; [*]
+</pre></section><section><h2>er</h2><a download href="apt-serenityos-v1-mermaid-er.mmd">Download source</a><pre>---
+config:
+  theme: base
+  fontFamily: &quot;system-ui, sans-serif&quot;
+  themeVariables:
+    background: &quot;#03090D&quot;
+    primaryColor: &quot;#0D1316&quot;
+    primaryTextColor: &quot;#FEFEFA&quot;
+    primaryBorderColor: &quot;#DE6953&quot;
+    secondaryColor: &quot;#1A2024&quot;
+    secondaryTextColor: &quot;#FEFEFA&quot;
+    secondaryBorderColor: &quot;#A4826D&quot;
+    tertiaryColor: &quot;#03090D&quot;
+    tertiaryTextColor: &quot;#FEFEFA&quot;
+    tertiaryBorderColor: &quot;#8E6E59&quot;
+    textColor: &quot;#FEFEFA&quot;
+    lineColor: &quot;#A0806A&quot;
+    mainBkg: &quot;#0D1316&quot;
+    nodeBorder: &quot;#DE6953&quot;
+    nodeTextColor: &quot;#FEFEFA&quot;
+    clusterBkg: &quot;#03090D&quot;
+    clusterBorder: &quot;#8E6E59&quot;
+    titleColor: &quot;#FEFEFA&quot;
+    edgeLabelBackground: &quot;#03090D&quot;
+    actorBkg: &quot;#0D1316&quot;
+    actorBorder: &quot;#DE6953&quot;
+    actorTextColor: &quot;#FEFEFA&quot;
+    actorLineColor: &quot;#A0806A&quot;
+    signalColor: &quot;#A0806A&quot;
+    signalTextColor: &quot;#FEFEFA&quot;
+    labelBoxBkgColor: &quot;#0D1316&quot;
+    labelBoxBorderColor: &quot;#8E6E59&quot;
+    labelTextColor: &quot;#FEFEFA&quot;
+    loopTextColor: &quot;#FEFEFA&quot;
+    noteBkgColor: &quot;#1A2024&quot;
+    noteBorderColor: &quot;#A4826D&quot;
+    noteTextColor: &quot;#FEFEFA&quot;
+    activationBkgColor: &quot;#1A2024&quot;
+    activationBorderColor: &quot;#A4826D&quot;
+    sequenceNumberColor: &quot;#03090D&quot;
+    labelColor: &quot;#FEFEFA&quot;
+    altBackground: &quot;#1A2024&quot;
+    classText: &quot;#FEFEFA&quot;
+    errorBkgColor: &quot;#0D1316&quot;
+    errorTextColor: &quot;#FEFEFA&quot;
+    darkMode: true
+    fontFamily: &quot;system-ui, sans-serif&quot;
+    fontSize: &quot;16px&quot;
+---
+erDiagram
+    PALETTE ||--o{ TOKEN : supplies
+    PALETTE {
+        string identity
+    }
+    TOKEN {
+        string source
+    }
+</pre></section></html>

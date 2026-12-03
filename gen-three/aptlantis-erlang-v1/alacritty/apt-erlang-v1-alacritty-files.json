@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-Erlang-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "erlang-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-erlang-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-erlang-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-erlang-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "b60d0eb3c01da2ebdf189c64e923b356a8821e63dc8c3a097d6eaeacf473dd2f"
+    },
+    {
+      "file": "apt-erlang-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "ddb976e0669a6a4ce2980e4e8a12999cad4b37b180ffa83701bd75e47c6ab8ee"
+    },
+    {
+      "file": "apt-erlang-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "3209c21d3bd25a885e421c89cc44232738cb3eca3065c9b6ec478528ed0283d7"
+    },
+    {
+      "file": "apt-erlang-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "1534ab4e3217e8e3e6c13d4756145e90916df2abc41aecab656861581f4298bd"
+    },
+    {
+      "file": "apt-erlang-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "f8f2ec57f4dbd308184c5a64c2ca5f35bad1ad3c86bd33d570cd6ce0fc8bf33b"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "windows_terminal",
+  "theme": "Aptlantis-Spark-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "spark-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-spark-v1-windows-terminal",
+  "files": [
+    {
+      "file": "apt-spark-v1-windows-terminal-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "a725a9db201f5882e40afc8831023112df6483a9dd0a20f3f576cc5ff4cca960"
+    },
+    {
+      "file": "apt-spark-v1-windows-terminal-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "6e360b5482bd16395e805a5f24307073c8231b1800a45ab1d049761312d50cf9"
+    },
+    {
+      "file": "apt-spark-v1-windows-terminal-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "d9986eefd8beae8da247d2bfa69280ccbe6d8f3928fb391c220b6ee015e75e83"
+    },
+    {
+      "file": "apt-spark-v1-windows-terminal-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "40c50dccd47f63b4bcaf9a02bfcd718f05ef6b4b896708239e6ab53d7c03727c"
+    },
+    {
+      "file": "apt-spark-v1-windows-terminal.json",
+      "role": "primary",
+      "logical_name": "windows-terminal.json",
+      "fixed_name_reason": null,
+      "sha256": "ea6a2f893200f3ec61686033da50923f79da4bf5231e1820485d55297fd353c9"
+    }
+  ]
+}

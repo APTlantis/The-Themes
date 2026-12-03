@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-Mermaid-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "mermaid-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-mermaid-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-mermaid-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-mermaid-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "b1dae06b38bfbbdb494de786e25fdafcb8bde39013f3fe84c2a4282c0dc55772"
+    },
+    {
+      "file": "apt-mermaid-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "40bb6ccfbf999d75cc157e624fcf21d84a9c914ba56f48534c49fada82a26cb6"
+    },
+    {
+      "file": "apt-mermaid-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "2d2fd2fb9a87f0d563827dec661627e7f351669f1e70dab48fd9e97ab5abc0c3"
+    },
+    {
+      "file": "apt-mermaid-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "cf98a755729dd56b9d4991fbf58a14069102d28da728e894a12154691e0fe76d"
+    },
+    {
+      "file": "apt-mermaid-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "141ecdccb9b77c545048db1516a55011d5c414217d13e005e14427c1ca4a23aa"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "windows_terminal",
+  "theme": "Aptlantis-DotNet-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "dotnet-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-dotnet-v1-windows-terminal",
+  "files": [
+    {
+      "file": "apt-dotnet-v1-windows-terminal-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "a24b98519ce2a418eb79328db1795248433c6f52b59bb1a393ddb7cce624e6fa"
+    },
+    {
+      "file": "apt-dotnet-v1-windows-terminal-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "4823dc03a597a3599cb75a3f128e6bec9665e965897f57989fe911a47b1fbf04"
+    },
+    {
+      "file": "apt-dotnet-v1-windows-terminal-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "7c1f832a167dfb7e0bb3496d14581c018eb96baef1e7b6b48cdee2f8f86a9600"
+    },
+    {
+      "file": "apt-dotnet-v1-windows-terminal-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "c460f229da429124d30583d2911653e3c87cd1d8196e646afa0d9672751ec51c"
+    },
+    {
+      "file": "apt-dotnet-v1-windows-terminal.json",
+      "role": "primary",
+      "logical_name": "windows-terminal.json",
+      "fixed_name_reason": null,
+      "sha256": "553d8e5156b4d8b76309e0a31645014ecf994a7158e317f5db4438b5c977b1b2"
+    }
+  ]
+}

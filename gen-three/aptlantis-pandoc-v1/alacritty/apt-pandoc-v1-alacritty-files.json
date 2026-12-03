@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-Pandoc-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "pandoc-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-pandoc-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-pandoc-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-pandoc-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "da90be32d5ec89dd85c01945b85295296a27c0ca2c19ceb095c6bf1e4a0f6e07"
+    },
+    {
+      "file": "apt-pandoc-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "7ec19b4ff0a6d40e819bb8c88f787e88c2c7ee211899919124f7b64afc03670d"
+    },
+    {
+      "file": "apt-pandoc-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "20ac25e237c3e0f234774b2031b483996464cb7c9dec14f41eed1fa31b99f12d"
+    },
+    {
+      "file": "apt-pandoc-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "6fa89f8db3477eac8ef915f2db339a8d8ec2039c19cf23b82a75ad31b9602e65"
+    },
+    {
+      "file": "apt-pandoc-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "eba0bbec4e77e2398794fdf1d28d3acefbde3c32065003e43d6c4c9f21125275"
+    }
+  ]
+}

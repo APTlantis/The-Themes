@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "windows_terminal",
+  "theme": "Aptlantis-Go-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "go-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-go-v1-windows-terminal",
+  "files": [
+    {
+      "file": "apt-go-v1-windows-terminal-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "d17cead06a5c00dc217ae01062e0465e3d179bc7223ada59ef609627c296a928"
+    },
+    {
+      "file": "apt-go-v1-windows-terminal-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "46434d8d4b1305f83ecb213eacfd2685f48c7d40058906fdce4ebfa095c8dda7"
+    },
+    {
+      "file": "apt-go-v1-windows-terminal-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "4c1ed17e5c7faac2c2acc1af907771389c7f320029b1863392579d45bbc991ef"
+    },
+    {
+      "file": "apt-go-v1-windows-terminal-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "673198ab24b80a6e15a0eb498fe534a8265f94391b09155aad434f80a3c1c2b3"
+    },
+    {
+      "file": "apt-go-v1-windows-terminal.json",
+      "role": "primary",
+      "logical_name": "windows-terminal.json",
+      "fixed_name_reason": null,
+      "sha256": "65f0ec73c1732e081311bcbd0eb978ea459012b7e098b9ac890d96364188f0a1"
+    }
+  ]
+}

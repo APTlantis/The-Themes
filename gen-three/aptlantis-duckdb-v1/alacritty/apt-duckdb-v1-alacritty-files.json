@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-DuckDB-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "duckdb-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-duckdb-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-duckdb-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-duckdb-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "afa1c1c9046050505849fb334cec4256826562be52ef7a7df71fa0238ad1c3d0"
+    },
+    {
+      "file": "apt-duckdb-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "a17fe08ac0da64ab0d940d5827f888cd69f6e652d4ab551cfb65cb4e578d56ea"
+    },
+    {
+      "file": "apt-duckdb-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "69da35fba9f238e90a7e985862ab2547d0fb9b5d1c91c9bc8f20b94e15ebc793"
+    },
+    {
+      "file": "apt-duckdb-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "7bd2aca87487e560e9c07e52a17321d5c05806c1e7fd27e9595839b4825ffb6a"
+    },
+    {
+      "file": "apt-duckdb-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "7dd33bb0a75f5fa829f78c8285ef7ef0269da60daad27d8761204a3a73d0f96a"
+    }
+  ]
+}

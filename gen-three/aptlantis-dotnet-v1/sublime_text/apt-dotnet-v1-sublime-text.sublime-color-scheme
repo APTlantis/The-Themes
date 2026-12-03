@@ -1,0 +1,88 @@
+{
+  "name": "Aptlantis-DotNet-v1",
+  "globals": {
+    "background": "#100949",
+    "foreground": "#FEFEFE",
+    "caret": "#FEFEFE",
+    "line_highlight": "#191C46",
+    "gutter": "#191C46",
+    "gutter_foreground": "#D98138",
+    "selection": "#400568",
+    "selection_foreground": "#FEFEFE",
+    "selection_border": "#C46E20",
+    "inactive_selection": "#400568",
+    "inactive_selection_foreground": "#FEFEFE",
+    "find_highlight": "#400568",
+    "find_highlight_foreground": "#FEFEFE",
+    "accent": "#B870FF",
+    "line_diff_added": "#73AA6D",
+    "line_diff_deleted": "#DB7E4D",
+    "line_diff_modified": "#F7D67C"
+  },
+  "rules": [
+    {
+      "scope": "comment",
+      "foreground": "#D98138"
+    },
+    {
+      "scope": "string",
+      "foreground": "#8D96B4"
+    },
+    {
+      "scope": "constant",
+      "foreground": "#B870FF"
+    },
+    {
+      "scope": "constant.numeric",
+      "foreground": "#ADD500"
+    },
+    {
+      "scope": "keyword",
+      "foreground": "#97A1C5"
+    },
+    {
+      "scope": "keyword.operator",
+      "foreground": "#AEE8FD"
+    },
+    {
+      "scope": "entity.name.function, support.function",
+      "foreground": "#5C99F8"
+    },
+    {
+      "scope": "entity.name.type, support.type, support.class",
+      "foreground": "#DB7E4D"
+    },
+    {
+      "scope": "entity.name.tag",
+      "foreground": "#97A1C5"
+    },
+    {
+      "scope": "entity.other.attribute-name",
+      "foreground": "#DB7E4D"
+    },
+    {
+      "scope": "constant.character.escape",
+      "foreground": "#B870FF"
+    },
+    {
+      "scope": "entity.name.label",
+      "foreground": "#5C99F8"
+    },
+    {
+      "scope": "invalid",
+      "foreground": "#DB7E4D"
+    },
+    {
+      "scope": "markup.inserted",
+      "foreground": "#73AA6D"
+    },
+    {
+      "scope": "markup.deleted",
+      "foreground": "#DB7E4D"
+    },
+    {
+      "scope": "markup.changed",
+      "foreground": "#F7D67C"
+    }
+  ]
+}

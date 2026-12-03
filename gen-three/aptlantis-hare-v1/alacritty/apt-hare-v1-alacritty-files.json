@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-Hare-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "hare-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-hare-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-hare-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-hare-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "4fd5d8d57869b520b1c70fdd681b6c7e4e04447d9cf6fa66637b58406f8370ca"
+    },
+    {
+      "file": "apt-hare-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "10d4dca2fc007cb6f84d63469c882f86e26a2a9e65260f787cac9e764feac3aa"
+    },
+    {
+      "file": "apt-hare-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "773c6f8af37e87713079c3d3fc947913d4c20389127c59967ba3b3ab9018a1f5"
+    },
+    {
+      "file": "apt-hare-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "68a24001d40bbe845ac35e80781c59be97af5725ea86ba7fbef4d13a89d38c30"
+    },
+    {
+      "file": "apt-hare-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "d2bff16bbd6286007ab00feb3797e32d02c7e33a9afd76fad88a371eef739bfe"
+    }
+  ]
+}

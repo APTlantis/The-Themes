@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-Wren-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "wren-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-wren-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-wren-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-wren-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "9292bf6b9a6441a6c6d402ee52d22b74ccfdce9cf5ad90abf1d354cdbbd8c88e"
+    },
+    {
+      "file": "apt-wren-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "c6f9f567346258501478e448c06398d506d316f4ace810345eca8d29a2cc15c9"
+    },
+    {
+      "file": "apt-wren-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "5e1abe4e8f4cefda866be54a7e36f9f9b8c8e74f1b2597cd6bbb8203b309714c"
+    },
+    {
+      "file": "apt-wren-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "76fe64cc751b097160ecf2a3e5301660037db4f952b7a71c6e0bf1ff7372f54f"
+    },
+    {
+      "file": "apt-wren-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "33c0caf7d0dac9a68fc7aa04785799f555835793f9c9b67da652b2e4ca18f110"
+    }
+  ]
+}

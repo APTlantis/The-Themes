@@ -1,0 +1,57 @@
+---
+config:
+  theme: base
+  fontFamily: "system-ui, sans-serif"
+  themeVariables:
+    background: "#380702"
+    primaryColor: "#3B1A13"
+    primaryTextColor: "#FDFEFC"
+    primaryBorderColor: "#F57151"
+    secondaryColor: "#47241D"
+    secondaryTextColor: "#FDFEFC"
+    secondaryBorderColor: "#FEF091"
+    tertiaryColor: "#380702"
+    tertiaryTextColor: "#FDFEFC"
+    tertiaryBorderColor: "#3D84A7"
+    textColor: "#FDFEFC"
+    lineColor: "#62A8CD"
+    mainBkg: "#3B1A13"
+    nodeBorder: "#F57151"
+    nodeTextColor: "#FDFEFC"
+    clusterBkg: "#380702"
+    clusterBorder: "#3D84A7"
+    titleColor: "#FDFEFC"
+    edgeLabelBackground: "#380702"
+    actorBkg: "#3B1A13"
+    actorBorder: "#F57151"
+    actorTextColor: "#FDFEFC"
+    actorLineColor: "#62A8CD"
+    signalColor: "#62A8CD"
+    signalTextColor: "#FDFEFC"
+    labelBoxBkgColor: "#3B1A13"
+    labelBoxBorderColor: "#3D84A7"
+    labelTextColor: "#FDFEFC"
+    loopTextColor: "#FDFEFC"
+    noteBkgColor: "#47241D"
+    noteBorderColor: "#FEF091"
+    noteTextColor: "#FDFEFC"
+    activationBkgColor: "#47241D"
+    activationBorderColor: "#FEF091"
+    sequenceNumberColor: "#380702"
+    labelColor: "#FDFEFC"
+    altBackground: "#47241D"
+    classText: "#FDFEFC"
+    errorBkgColor: "#3B1A13"
+    errorTextColor: "#FDFEFC"
+    darkMode: true
+    fontFamily: "system-ui, sans-serif"
+    fontSize: "16px"
+---
+classDiagram
+    class Palette {
+        +colors
+    }
+    class Theme {
+        +tokens
+    }
+    Palette --> Theme : adapts

@@ -1,0 +1,54 @@
+---
+config:
+  theme: base
+  fontFamily: "system-ui, sans-serif"
+  themeVariables:
+    background: "#020C45"
+    primaryColor: "#0E1C42"
+    primaryTextColor: "#FDFDFD"
+    primaryBorderColor: "#8581FF"
+    secondaryColor: "#17274D"
+    secondaryTextColor: "#FDFDFD"
+    secondaryBorderColor: "#FDF176"
+    tertiaryColor: "#020C45"
+    tertiaryTextColor: "#FDFDFD"
+    tertiaryBorderColor: "#BD6110"
+    textColor: "#FDFDFD"
+    lineColor: "#DA7B35"
+    mainBkg: "#0E1C42"
+    nodeBorder: "#8581FF"
+    nodeTextColor: "#FDFDFD"
+    clusterBkg: "#020C45"
+    clusterBorder: "#BD6110"
+    titleColor: "#FDFDFD"
+    edgeLabelBackground: "#020C45"
+    actorBkg: "#0E1C42"
+    actorBorder: "#8581FF"
+    actorTextColor: "#FDFDFD"
+    actorLineColor: "#DA7B35"
+    signalColor: "#DA7B35"
+    signalTextColor: "#FDFDFD"
+    labelBoxBkgColor: "#0E1C42"
+    labelBoxBorderColor: "#BD6110"
+    labelTextColor: "#FDFDFD"
+    loopTextColor: "#FDFDFD"
+    noteBkgColor: "#17274D"
+    noteBorderColor: "#FDF176"
+    noteTextColor: "#FDFDFD"
+    activationBkgColor: "#17274D"
+    activationBorderColor: "#FDF176"
+    sequenceNumberColor: "#020C45"
+    labelColor: "#FDFDFD"
+    altBackground: "#17274D"
+    classText: "#FDFDFD"
+    errorBkgColor: "#0E1C42"
+    errorTextColor: "#FDFDFD"
+    darkMode: true
+    fontFamily: "system-ui, sans-serif"
+    fontSize: "16px"
+---
+stateDiagram-v2
+    [*] --> Draft
+    Draft --> Validated : check
+    Validated --> Exported : export
+    Exported --> [*]

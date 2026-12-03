@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-Racket-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "racket-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-racket-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-racket-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-racket-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "24a9822c92a096dcea727238eb1c36058ca2b674521faa033f33e66307e94fef"
+    },
+    {
+      "file": "apt-racket-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "50fcaec69886cd8ed7f80274f6c6faeab047033f24aa57fce99bf40085a1a000"
+    },
+    {
+      "file": "apt-racket-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "7e2c1ad79b657bde13313c5ce9f5120e97111139c4513e79407c30eaf96abd4f"
+    },
+    {
+      "file": "apt-racket-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "a0da7de1525ed9f6649d620a81cd8c1800669671fb6b177878dc74bac707750d"
+    },
+    {
+      "file": "apt-racket-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "2ed1808a617db88da6676fd2bbbba19ef996c2d13061669e8db59afa921ec4a4"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-Zig-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "zig-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-zig-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-zig-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-zig-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "0b14da11532621b007f6861ae8724975d39242f83cd82f8660cac6e84ad54403"
+    },
+    {
+      "file": "apt-zig-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "b76574b9284f417e2ede031e34ca5e1118603f00591db02a34beb190924bc73e"
+    },
+    {
+      "file": "apt-zig-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "20cf63ed32a1ebb91ef75f0769d21e9f2704fbc91c3762b0fa14e2757a262748"
+    },
+    {
+      "file": "apt-zig-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "a7dc34eefdddbf9cac04caead0be97f069c6b90485a80bb2585c0c76af0e3cb1"
+    },
+    {
+      "file": "apt-zig-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "168254dd844166991bc5c644a82cb16d87ff55e25118b610ffac214082c078ba"
+    }
+  ]
+}

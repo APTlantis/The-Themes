@@ -1,0 +1,77 @@
+{
+  "roles": {
+    "background": "color_04",
+    "foreground": "color_32",
+    "primary": "color_22",
+    "secondary": "color_02",
+    "panel": "color_05",
+    "muted": "color_18",
+    "selection": "color_22",
+    "cursor": "color_02",
+    "warning": "color_29",
+    "error": "color_25",
+    "success": "color_29",
+    "info": "color_27",
+    "red": "color_25",
+    "green": "color_29",
+    "yellow": "color_29",
+    "blue": "color_23",
+    "magenta": "color_28",
+    "cyan": "color_27",
+    "black": "color_01",
+    "white": "color_32",
+    "keyword": "color_23",
+    "string": "color_02",
+    "number": "color_14",
+    "function": "color_22",
+    "type": "color_29",
+    "operator": "color_12",
+    "constant": "color_28",
+    "comment": "color_18"
+  },
+  "findings": [
+    {
+      "role": "warning",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 35.40107025157809,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "success",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 95.40107025157809,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "green",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 95.40107025157809,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "yellow",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_29",
+      "hue_distance": 45.40107025157809,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "role": "cyan",
+      "kind": "unavailable_conventional_hue",
+      "source": "color_27",
+      "hue_distance": 37.393077901286915,
+      "message": "Closest image hue used; no new hue introduced"
+    },
+    {
+      "kind": "semantic_collision",
+      "source": "color_29",
+      "roles": [
+        "warning",
+        "success"
+      ]
+    }
+  ]
+}

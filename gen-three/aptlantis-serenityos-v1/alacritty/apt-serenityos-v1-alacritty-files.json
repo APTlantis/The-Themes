@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-SerenityOS-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "serenityos-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-serenityos-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-serenityos-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-serenityos-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "f86ac3d72eaa8af04e461b0da5ea96fd9e88adf0a27cf58975fe2c512493ddbd"
+    },
+    {
+      "file": "apt-serenityos-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "98c5bcf4e2cf015a1b859e6834b331fa06ee093025c2e048c65e048264d658be"
+    },
+    {
+      "file": "apt-serenityos-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "55c5b4f1b34d81311e5a30e4bde21caf3e58640164e7e9e563ccffd4837984de"
+    },
+    {
+      "file": "apt-serenityos-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "55fcd836fb4babb95864eccb9b3bd77498b6ea826f1236bfea6e10d79d0fb37f"
+    },
+    {
+      "file": "apt-serenityos-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "00649a60f3304bbb0062561d7a385100a2aefd95f3001f66de92eebcd4a31059"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-Gleam-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "gleam-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-gleam-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-gleam-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-gleam-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "d4edf15a8cb3b9d042411d930de9d491a5b0e34364a4534bdbee38ed35cb41dd"
+    },
+    {
+      "file": "apt-gleam-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "cad92e27bcff79e30b267c71a26d6a9ef8a41aaac8ee469965ccca80e03c938d"
+    },
+    {
+      "file": "apt-gleam-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "e6975860ea0123e62dd17afdcf17a3ac5ef06adc6c0737a33e54f9b38fd014d2"
+    },
+    {
+      "file": "apt-gleam-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "aeee5d70a7a0c3d4bf9a16e61f8a11b2036657ac0ac335125eafe0709e4a4969"
+    },
+    {
+      "file": "apt-gleam-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "de631159ff89d0058a28571ec2d77b6c2828149a62007d14ef574f79f7233d36"
+    }
+  ]
+}
