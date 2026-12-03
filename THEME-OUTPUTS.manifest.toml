@@ -1,0 +1,38 @@
+[manifest]
+schema = "APTlantis Entity Manifest"
+schema_version = "2.4"
+manifest_type = "directory"
+canonical_name = "THEME-OUTPUTS.manifest.toml"
+last_updated = "2026-12-03"
+maintainer = "Herb"
+
+[entity]
+id = "visual-engineering-theme-outputs"
+title = "THEME-OUTPUTS"
+kind = "directory"
+status = "active"
+description = "Generated runs by collection generation"
+
+[governance]
+primary_standard = "WGS"
+primary_standard_path = "D:/.city_hall/WGS/README.md"
+additional_standards = ["PPS", "SFDS"]
+additional_standard_paths = ["D:/.city_hall/PPS/README.md", "D:/.city_hall/SFDS/README.md"]
+
+[lifecycle]
+state = "active"
+created = "2026-12-03"
+last_updated = "2026-12-03"
+maintainer = "Herb"
+
+[directory]
+path = "E:\\THEME-OUTPUTS"
+role = "Generated runs by collection generation"
+
+[relationships]
+parent = "E:\\"
+workspace = "E:/Visual-Engineering.manifest.toml"
+
+[agent]
+read_first = ["AGENTS.md", "THEME-OUTPUTS.manifest.toml", "../CITY-HALL/README.md"]
+notes = "Generated runs by collection generation. Follow the workspace charter."

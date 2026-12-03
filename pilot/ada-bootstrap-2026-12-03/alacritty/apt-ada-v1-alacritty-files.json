@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-Ada-v1",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "ada-v1",
+    "evidence": [
+      {
+        "source": "--theme-version",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-ada-v1-alacritty",
+  "files": [
+    {
+      "file": "apt-ada-v1-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-ada-v1.toml",
+      "fixed_name_reason": null,
+      "sha256": "cee83b5132a174ef628ae14f0cbbd1f3d893fae9a0719a485589cc6afbd1eec6"
+    },
+    {
+      "file": "apt-ada-v1-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "1c0737bd38706bd60af69a6116a48252e75065a330a2373f8edde252b0729022"
+    },
+    {
+      "file": "apt-ada-v1-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "a021cc101252d26fa4ad44cc404d9749e1177d227e36211b516b426beede7cf4"
+    },
+    {
+      "file": "apt-ada-v1-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "2785f0cc239f34c26717bd0bb08b00ce1e09390189448b88960bacb33466de20"
+    },
+    {
+      "file": "apt-ada-v1-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "78161c707aa54bad6133cf56a03ec9856878942d2cad50fc654482a6fb744f71"
+    }
+  ]
+}
