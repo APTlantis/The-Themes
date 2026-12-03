@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-Clojure",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "clojure",
+    "evidence": [
+      {
+        "source": "source.filename",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-clojure-alacritty",
+  "files": [
+    {
+      "file": "apt-clojure-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-clojure.toml",
+      "fixed_name_reason": null,
+      "sha256": "7b5c7ba0253cac94e9ce63a1e60e8288fe2c54057eb3a04b88f6db447ee8284d"
+    },
+    {
+      "file": "apt-clojure-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "c8211de04fb14c45c971f46503e557c8ef2e32c88783f5fe820b719df4c6fe68"
+    },
+    {
+      "file": "apt-clojure-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "d3134f5a60e836403cf4fb617f0377328ff51c4d903a05c2e35dcac10fcf85c1"
+    },
+    {
+      "file": "apt-clojure-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "ed43ec7b890a700dcbb3ef1057854d18aa7ce5c1ee966ef6f20b153b2ade5a8f"
+    },
+    {
+      "file": "apt-clojure-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "0d103b36f2f2d2d8b5f3b309fad5b9a69cf11601c08dfd02c16c525fe66189ff"
+    }
+  ]
+}

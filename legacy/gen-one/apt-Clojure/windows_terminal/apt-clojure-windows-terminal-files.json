@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "windows_terminal",
+  "theme": "Aptlantis-Clojure",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "clojure",
+    "evidence": [
+      {
+        "source": "source.filename",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-clojure-windows-terminal",
+  "files": [
+    {
+      "file": "apt-clojure-windows-terminal-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "b113850d6a2cab3a4a3221e845c86f7dc83703b2b95771a175b80cc8da1ad33d"
+    },
+    {
+      "file": "apt-clojure-windows-terminal-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "4b5a5f21dacd24efb14c9b2de142fbabeb03add08a01e9957b50d3bb6c06d6ab"
+    },
+    {
+      "file": "apt-clojure-windows-terminal-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "843b729b8061f55a0cf525bd97cb371b37c3d8b9a7dc6e0d575a41ad8f7fdf89"
+    },
+    {
+      "file": "apt-clojure-windows-terminal-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "0d103b36f2f2d2d8b5f3b309fad5b9a69cf11601c08dfd02c16c525fe66189ff"
+    },
+    {
+      "file": "apt-clojure-windows-terminal.json",
+      "role": "primary",
+      "logical_name": "windows-terminal.json",
+      "fixed_name_reason": null,
+      "sha256": "d2f3aff46b84f70efb2bc9a94cddce13f7800a385478fbe8084cb0e721b80592"
+    }
+  ]
+}

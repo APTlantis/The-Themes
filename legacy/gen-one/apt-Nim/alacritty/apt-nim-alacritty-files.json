@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "alacritty",
+  "theme": "Aptlantis-Nim",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "nim",
+    "evidence": [
+      {
+        "source": "source.filename",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-nim-alacritty",
+  "files": [
+    {
+      "file": "apt-nim-alacritty.toml",
+      "role": "primary",
+      "logical_name": "aptlantis-nim.toml",
+      "fixed_name_reason": null,
+      "sha256": "fd364658c868092825caf94cf5a80228e69c91d34b151b5c0e5a9575b1a815d1"
+    },
+    {
+      "file": "apt-nim-alacritty-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "3f1aad018f500fe21a937092979dbab29f4644290e83de105e93542dc3c1f2eb"
+    },
+    {
+      "file": "apt-nim-alacritty-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "83c22de0f5019a08d6d711f5727731c8d5f4b336acb4a7e9c3288b053f33ddee"
+    },
+    {
+      "file": "apt-nim-alacritty-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "f12865d6626f2e04a6926ac92b623e18ace091291bafee1816309d92aec45683"
+    },
+    {
+      "file": "apt-nim-alacritty-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "23f4eb787f4ba49790f878e8aac2bf1fb4002967779523e8a55b7210c345777a"
+    }
+  ]
+}

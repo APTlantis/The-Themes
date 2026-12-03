@@ -1,0 +1,88 @@
+{
+  "name": "Aptlantis-Nim",
+  "globals": {
+    "background": "#1C0E03",
+    "foreground": "#FEF674",
+    "caret": "#FEF674",
+    "line_highlight": "#231810",
+    "gutter": "#231810",
+    "gutter_foreground": "#AB8935",
+    "selection": "#342F00",
+    "selection_foreground": "#FEF674",
+    "selection_border": "#9A7821",
+    "inactive_selection": "#342F00",
+    "inactive_selection_foreground": "#FEF674",
+    "find_highlight": "#342F00",
+    "find_highlight_foreground": "#FEF674",
+    "accent": "#FEEC43",
+    "line_diff_added": "#FEF674",
+    "line_diff_deleted": "#B8826A",
+    "line_diff_modified": "#AB8935"
+  },
+  "rules": [
+    {
+      "scope": "comment",
+      "foreground": "#AB8935"
+    },
+    {
+      "scope": "string",
+      "foreground": "#AD8371"
+    },
+    {
+      "scope": "constant",
+      "foreground": "#FDDC2E"
+    },
+    {
+      "scope": "constant.numeric",
+      "foreground": "#FEF674"
+    },
+    {
+      "scope": "keyword",
+      "foreground": "#C2A63B"
+    },
+    {
+      "scope": "keyword.operator",
+      "foreground": "#C37C10"
+    },
+    {
+      "scope": "entity.name.function, support.function",
+      "foreground": "#B5874B"
+    },
+    {
+      "scope": "entity.name.type, support.type, support.class",
+      "foreground": "#F8BA14"
+    },
+    {
+      "scope": "entity.name.tag",
+      "foreground": "#C2A63B"
+    },
+    {
+      "scope": "entity.other.attribute-name",
+      "foreground": "#F8BA14"
+    },
+    {
+      "scope": "constant.character.escape",
+      "foreground": "#FDDC2E"
+    },
+    {
+      "scope": "entity.name.label",
+      "foreground": "#B5874B"
+    },
+    {
+      "scope": "invalid",
+      "foreground": "#B8826A"
+    },
+    {
+      "scope": "markup.inserted",
+      "foreground": "#FEF674"
+    },
+    {
+      "scope": "markup.deleted",
+      "foreground": "#B8826A"
+    },
+    {
+      "scope": "markup.changed",
+      "foreground": "#AB8935"
+    }
+  ]
+}

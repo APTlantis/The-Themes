@@ -1,0 +1,54 @@
+{
+  "schema": "aptlantis.artifact-manifest.v2",
+  "target": "windows_terminal",
+  "theme": "Aptlantis-Nim",
+  "theme_identity": {
+    "version": 1,
+    "prefix": "apt",
+    "slug": "nim",
+    "evidence": [
+      {
+        "source": "source.filename",
+        "version": 1
+      }
+    ]
+  },
+  "stem": "apt-nim-windows-terminal",
+  "files": [
+    {
+      "file": "apt-nim-windows-terminal-palette.toml",
+      "role": "palette",
+      "logical_name": "palette.toml",
+      "fixed_name_reason": null,
+      "sha256": "33d92e6e710a23f37c8455ab573ed4d16a32ddcb6bddd17068015e8abecd8da3"
+    },
+    {
+      "file": "apt-nim-windows-terminal-swatch.png",
+      "role": "swatch",
+      "logical_name": "swatch.png",
+      "fixed_name_reason": null,
+      "sha256": "81d1bc0fab38825ea7647de2e3f7d9fbe251bbadb246b5db5692f18c4a4f3d5b"
+    },
+    {
+      "file": "apt-nim-windows-terminal-tokens.json",
+      "role": "tokens",
+      "logical_name": "tokens.json",
+      "fixed_name_reason": null,
+      "sha256": "00c55dc630fc52f44a9537e61d9ac24ecba07a19ddc59e2d84d7dc677598b3f8"
+    },
+    {
+      "file": "apt-nim-windows-terminal-validation.json",
+      "role": "validation",
+      "logical_name": "validation.json",
+      "fixed_name_reason": null,
+      "sha256": "23f4eb787f4ba49790f878e8aac2bf1fb4002967779523e8a55b7210c345777a"
+    },
+    {
+      "file": "apt-nim-windows-terminal.json",
+      "role": "primary",
+      "logical_name": "windows-terminal.json",
+      "fixed_name_reason": null,
+      "sha256": "c8842b4c9f8ea31255abf1af42270739476e515c2abceeeeb2eef01ae7c3687e"
+    }
+  ]
+}
